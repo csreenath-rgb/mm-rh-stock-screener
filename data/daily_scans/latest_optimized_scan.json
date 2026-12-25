@@ -1,16 +1,16 @@
 {
-  "scan_date": "2026-12-24",
-  "generated_at": "2026-12-24 19:24:06",
+  "scan_date": "2026-12-25",
+  "generated_at": "2026-12-25 19:25:31",
   "universe": "All US stocks",
   "stats": {
     "total_processed": 3720,
     "total_analyzed": 2006,
     "fundamentals_unavailable": 25,
-    "processing_time_seconds": 3719.9448816776276,
-    "actual_tps": 1.0000148169728653,
+    "processing_time_seconds": 3720.0493705272675,
+    "actual_tps": 0.9999867285290194,
     "error_rate": 0.0,
-    "buy_count": 368,
-    "sell_count": 601
+    "buy_count": 365,
+    "sell_count": 600
   },
   "market": {
     "spy_phase": "Base Building",
@@ -162,15 +162,15 @@
     },
     {
       "ticker": "ATI",
-      "score": 105.6,
+      "score": 105.9,
       "phase": 2,
-      "current_price": 224.53,
-      "stop_loss": 202.08,
-      "target_price": 291.89,
+      "current_price": 224.32,
+      "stop_loss": 201.89,
+      "target_price": 291.62,
       "risk_reward_ratio": 3.0,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": 0.842,
+      "rs_slope": 0.841,
       "volume_ratio": null
     },
     {
@@ -278,6 +278,19 @@
       "volume_ratio": null
     },
     {
+      "ticker": "TRGP",
+      "score": 102.8,
+      "phase": 2,
+      "current_price": 316.52,
+      "stop_loss": 292.53,
+      "target_price": 411.48,
+      "risk_reward_ratio": 3.96,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": 0.249,
+      "volume_ratio": null
+    },
+    {
       "ticker": "RYTM",
       "score": 102.4,
       "phase": 2,
@@ -291,42 +304,29 @@
       "volume_ratio": null
     },
     {
-      "ticker": "TRGP",
-      "score": 102.4,
-      "phase": 2,
-      "current_price": 316.52,
-      "stop_loss": 292.53,
-      "target_price": 411.48,
-      "risk_reward_ratio": 3.96,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.249,
-      "volume_ratio": null
-    },
-    {
       "ticker": "ANGX",
       "score": 102.2,
       "phase": 2,
-      "current_price": 5.16,
-      "stop_loss": 4.64,
-      "target_price": 6.7,
+      "current_price": 5.13,
+      "stop_loss": 4.62,
+      "target_price": 6.67,
       "risk_reward_ratio": 3.0,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": 0.85,
+      "rs_slope": 0.843,
       "volume_ratio": null
     },
     {
       "ticker": "DHT",
-      "score": 102.0,
+      "score": 101.9,
       "phase": 2,
-      "current_price": 24.02,
-      "stop_loss": 21.62,
-      "target_price": 31.23,
+      "current_price": 23.87,
+      "stop_loss": 21.48,
+      "target_price": 31.03,
       "risk_reward_ratio": 3.0,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": 0.156,
+      "rs_slope": 0.146,
       "volume_ratio": null
     },
     {
@@ -344,15 +344,28 @@
     },
     {
       "ticker": "AII",
-      "score": 101.3,
+      "score": 101.5,
       "phase": 2,
-      "current_price": 29.41,
-      "stop_loss": 28.53,
-      "target_price": 38.23,
+      "current_price": 29.45,
+      "stop_loss": 28.57,
+      "target_price": 38.29,
       "risk_reward_ratio": 10.0,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": -0.033,
+      "rs_slope": -0.031,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "DOC",
+      "score": 101.4,
+      "phase": 2,
+      "current_price": 20.99,
+      "stop_loss": 19.52,
+      "target_price": 27.29,
+      "risk_reward_ratio": 4.29,
+      "entry_quality": "Good",
+      "breakout_price": 20.6,
+      "rs_slope": 0.03,
       "volume_ratio": null
     },
     {
@@ -366,19 +379,6 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": 0.028,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "DOC",
-      "score": 100.8,
-      "phase": 2,
-      "current_price": 20.88,
-      "stop_loss": 19.52,
-      "target_price": 27.14,
-      "risk_reward_ratio": 4.62,
-      "entry_quality": "Good",
-      "breakout_price": 20.6,
-      "rs_slope": 0.022,
       "volume_ratio": null
     },
     {
@@ -408,6 +408,19 @@
       "volume_ratio": null
     },
     {
+      "ticker": "ELAN",
+      "score": 100.5,
+      "phase": 2,
+      "current_price": 26.94,
+      "stop_loss": 26.13,
+      "target_price": 35.02,
+      "risk_reward_ratio": 10.0,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": 0.083,
+      "volume_ratio": null
+    },
+    {
       "ticker": "LFST",
       "score": 100.5,
       "phase": 2,
@@ -431,19 +444,6 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": 0.132,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "ELAN",
-      "score": 100.3,
-      "phase": 2,
-      "current_price": 26.9,
-      "stop_loss": 26.09,
-      "target_price": 34.96,
-      "risk_reward_ratio": 10.0,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.08,
       "volume_ratio": null
     },
     {
@@ -499,6 +499,19 @@
       "volume_ratio": null
     },
     {
+      "ticker": "CON",
+      "score": 99.4,
+      "phase": 2,
+      "current_price": 45.61,
+      "stop_loss": 41.83,
+      "target_price": 59.29,
+      "risk_reward_ratio": 3.62,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": 0.244,
+      "volume_ratio": null
+    },
+    {
       "ticker": "PMTS",
       "score": 99.4,
       "phase": 2,
@@ -535,19 +548,6 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": 0.288,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "CON",
-      "score": 99.0,
-      "phase": 2,
-      "current_price": 45.69,
-      "stop_loss": 41.83,
-      "target_price": 59.4,
-      "risk_reward_ratio": 3.55,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.246,
       "volume_ratio": null
     },
     {
@@ -590,6 +590,19 @@
       "volume_ratio": null
     },
     {
+      "ticker": "IOT",
+      "score": 98.6,
+      "phase": 2,
+      "current_price": 43.14,
+      "stop_loss": 41.14,
+      "target_price": 56.08,
+      "risk_reward_ratio": 6.49,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": 0.312,
+      "volume_ratio": null
+    },
+    {
       "ticker": "FWRG",
       "score": 98.5,
       "phase": 2,
@@ -629,16 +642,16 @@
       "volume_ratio": null
     },
     {
-      "ticker": "IOT",
-      "score": 98.2,
+      "ticker": "TMO",
+      "score": 98.3,
       "phase": 2,
-      "current_price": 43.14,
-      "stop_loss": 41.14,
-      "target_price": 56.08,
-      "risk_reward_ratio": 6.49,
+      "current_price": 728.27,
+      "stop_loss": 687.88,
+      "target_price": 946.75,
+      "risk_reward_ratio": 5.41,
       "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.312,
+      "breakout_price": 727.05,
+      "rs_slope": 0.277,
       "volume_ratio": null
     },
     {
@@ -652,19 +665,6 @@
       "entry_quality": "Good",
       "breakout_price": 430.99,
       "rs_slope": 0.119,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "TMO",
-      "score": 98.1,
-      "phase": 2,
-      "current_price": 728.27,
-      "stop_loss": 687.88,
-      "target_price": 946.75,
-      "risk_reward_ratio": 5.41,
-      "entry_quality": "Good",
-      "breakout_price": 727.05,
-      "rs_slope": 0.277,
       "volume_ratio": null
     },
     {
@@ -746,6 +746,19 @@
       "volume_ratio": null
     },
     {
+      "ticker": "VAC",
+      "score": 97.4,
+      "phase": 2,
+      "current_price": 124.74,
+      "stop_loss": 116.09,
+      "target_price": 162.16,
+      "risk_reward_ratio": 4.32,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": 0.84,
+      "volume_ratio": null
+    },
+    {
       "ticker": "RTX",
       "score": 97.3,
       "phase": 2,
@@ -785,6 +798,19 @@
       "volume_ratio": null
     },
     {
+      "ticker": "ENOV",
+      "score": 97.0,
+      "phase": 2,
+      "current_price": 29.01,
+      "stop_loss": 26.11,
+      "target_price": 37.71,
+      "risk_reward_ratio": 3.0,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": 0.131,
+      "volume_ratio": null
+    },
+    {
       "ticker": "LIND",
       "score": 97.0,
       "phase": 2,
@@ -811,6 +837,19 @@
       "volume_ratio": null
     },
     {
+      "ticker": "ECO",
+      "score": 96.8,
+      "phase": 2,
+      "current_price": 89.93,
+      "stop_loss": 81.15,
+      "target_price": 116.91,
+      "risk_reward_ratio": 3.07,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": 0.171,
+      "volume_ratio": null
+    },
+    {
       "ticker": "ASND",
       "score": 96.7,
       "phase": 2,
@@ -821,19 +860,6 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": -0.258,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "VAC",
-      "score": 96.7,
-      "phase": 2,
-      "current_price": 124.74,
-      "stop_loss": 116.87,
-      "target_price": 162.16,
-      "risk_reward_ratio": 4.76,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.83,
       "volume_ratio": null
     },
     {
@@ -863,19 +889,6 @@
       "volume_ratio": null
     },
     {
-      "ticker": "ECO",
-      "score": 96.5,
-      "phase": 2,
-      "current_price": 90.7,
-      "stop_loss": 81.63,
-      "target_price": 117.91,
-      "risk_reward_ratio": 3.0,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.184,
-      "volume_ratio": null
-    },
-    {
       "ticker": "VRSK",
       "score": 96.5,
       "phase": 2,
@@ -899,19 +912,6 @@
       "entry_quality": "Good",
       "breakout_price": 179.43,
       "rs_slope": 0.034,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "APPN",
-      "score": 96.1,
-      "phase": 2,
-      "current_price": 56.74,
-      "stop_loss": 52.38,
-      "target_price": 73.76,
-      "risk_reward_ratio": 3.9,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.074,
       "volume_ratio": null
     },
     {
@@ -951,6 +951,19 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": 0.586,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "APPN",
+      "score": 96.0,
+      "phase": 2,
+      "current_price": 56.74,
+      "stop_loss": 52.38,
+      "target_price": 73.76,
+      "risk_reward_ratio": 3.9,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": 0.074,
       "volume_ratio": null
     },
     {
@@ -1059,15 +1072,15 @@
     },
     {
       "ticker": "EXPD",
-      "score": 95.3,
+      "score": 95.2,
       "phase": 2,
-      "current_price": 202.93,
+      "current_price": 202.91,
       "stop_loss": 195.47,
-      "target_price": 263.81,
-      "risk_reward_ratio": 8.16,
+      "target_price": 263.78,
+      "risk_reward_ratio": 8.18,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": -0.072,
+      "rs_slope": -0.073,
       "volume_ratio": null
     },
     {
@@ -1107,19 +1120,6 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": 0.482,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "DG",
-      "score": 94.7,
-      "phase": 2,
-      "current_price": 139.91,
-      "stop_loss": 134.64,
-      "target_price": 181.88,
-      "risk_reward_ratio": 7.97,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.229,
       "volume_ratio": null
     },
     {
@@ -1172,6 +1172,19 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": 0.347,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "DG",
+      "score": 94.4,
+      "phase": 2,
+      "current_price": 139.51,
+      "stop_loss": 134.64,
+      "target_price": 181.36,
+      "risk_reward_ratio": 8.6,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": 0.225,
       "volume_ratio": null
     },
     {
@@ -1318,16 +1331,16 @@
       "volume_ratio": null
     },
     {
-      "ticker": "ENOV",
-      "score": 92.4,
+      "ticker": "AWK",
+      "score": 92.5,
       "phase": 2,
-      "current_price": 29.14,
-      "stop_loss": 26.22,
-      "target_price": 37.88,
-      "risk_reward_ratio": 3.0,
+      "current_price": 153.79,
+      "stop_loss": 149.18,
+      "target_price": 199.93,
+      "risk_reward_ratio": 10.0,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": 0.137,
+      "rs_slope": 0.006,
       "volume_ratio": null
     },
     {
@@ -1357,16 +1370,16 @@
       "volume_ratio": null
     },
     {
-      "ticker": "AWK",
+      "ticker": "ED",
       "score": 92.0,
       "phase": 2,
-      "current_price": 153.54,
-      "stop_loss": 148.93,
-      "target_price": 199.6,
+      "current_price": 118.09,
+      "stop_loss": 114.55,
+      "target_price": 153.52,
       "risk_reward_ratio": 10.0,
       "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.004,
+      "breakout_price": 116.91,
+      "rs_slope": -0.203,
       "volume_ratio": null
     },
     {
@@ -1386,13 +1399,13 @@
       "ticker": "BAH",
       "score": 91.9,
       "phase": 2,
-      "current_price": 107.02,
+      "current_price": 107.17,
       "stop_loss": 99.32,
-      "target_price": 139.13,
-      "risk_reward_ratio": 4.17,
+      "target_price": 139.32,
+      "risk_reward_ratio": 4.1,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": 0.97,
+      "rs_slope": 0.972,
       "volume_ratio": null
     },
     {
@@ -1406,19 +1419,6 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": 0.664,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "ED",
-      "score": 91.8,
-      "phase": 2,
-      "current_price": 118.04,
-      "stop_loss": 114.5,
-      "target_price": 153.45,
-      "risk_reward_ratio": 10.0,
-      "entry_quality": "Good",
-      "breakout_price": 116.91,
-      "rs_slope": -0.203,
       "volume_ratio": null
     },
     {
@@ -1477,23 +1477,23 @@
       "ticker": "ALTG",
       "score": 91.0,
       "phase": 2,
-      "current_price": 7.61,
-      "stop_loss": 6.85,
-      "target_price": 9.89,
+      "current_price": 7.6,
+      "stop_loss": 6.84,
+      "target_price": 9.88,
       "risk_reward_ratio": 3.0,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": 0.567,
+      "rs_slope": 0.565,
       "volume_ratio": null
     },
     {
       "ticker": "ARMK",
       "score": 90.9,
       "phase": 2,
-      "current_price": 60.93,
+      "current_price": 60.92,
       "stop_loss": 56.91,
-      "target_price": 79.21,
-      "risk_reward_ratio": 4.55,
+      "target_price": 79.2,
+      "risk_reward_ratio": 4.56,
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": 0.135,
@@ -1565,6 +1565,19 @@
       "volume_ratio": null
     },
     {
+      "ticker": "GTLB",
+      "score": 90.6,
+      "phase": 2,
+      "current_price": 53.01,
+      "stop_loss": 50.2,
+      "target_price": 68.91,
+      "risk_reward_ratio": 5.67,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": 0.306,
+      "volume_ratio": null
+    },
+    {
       "ticker": "OPCH",
       "score": 90.5,
       "phase": 2,
@@ -1578,29 +1591,16 @@
       "volume_ratio": null
     },
     {
-      "ticker": "ARDT",
+      "ticker": "EXLS",
       "score": 90.2,
       "phase": 2,
-      "current_price": 17.99,
-      "stop_loss": 16.32,
-      "target_price": 23.39,
-      "risk_reward_ratio": 3.24,
+      "current_price": 45.45,
+      "stop_loss": 42.77,
+      "target_price": 59.09,
+      "risk_reward_ratio": 5.08,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": 0.725,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "GTLB",
-      "score": 90.1,
-      "phase": 2,
-      "current_price": 53.01,
-      "stop_loss": 50.2,
-      "target_price": 68.91,
-      "risk_reward_ratio": 5.67,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.306,
+      "rs_slope": -0.068,
       "volume_ratio": null
     },
     {
@@ -1620,13 +1620,13 @@
       "ticker": "ABBV",
       "score": 90.0,
       "phase": 2,
-      "current_price": 292.66,
-      "stop_loss": 283.88,
-      "target_price": 380.46,
+      "current_price": 292.62,
+      "stop_loss": 283.84,
+      "target_price": 380.41,
       "risk_reward_ratio": 10.0,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": 0.029,
+      "rs_slope": 0.028,
       "volume_ratio": null
     },
     {
@@ -1669,29 +1669,42 @@
       "volume_ratio": null
     },
     {
+      "ticker": "ARDT",
+      "score": 89.7,
+      "phase": 2,
+      "current_price": 18.04,
+      "stop_loss": 16.32,
+      "target_price": 23.45,
+      "risk_reward_ratio": 3.15,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": 0.729,
+      "volume_ratio": null
+    },
+    {
       "ticker": "BB",
       "score": 89.4,
       "phase": 2,
-      "current_price": 13.07,
-      "stop_loss": 11.76,
-      "target_price": 16.99,
+      "current_price": 13.06,
+      "stop_loss": 11.75,
+      "target_price": 16.98,
       "risk_reward_ratio": 3.0,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": 1.749,
+      "rs_slope": 1.748,
       "volume_ratio": null
     },
     {
       "ticker": "CPA",
       "score": 89.4,
       "phase": 2,
-      "current_price": 160.28,
+      "current_price": 160.29,
       "stop_loss": 151.08,
-      "target_price": 208.36,
-      "risk_reward_ratio": 5.23,
+      "target_price": 208.38,
+      "risk_reward_ratio": 5.22,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": 0.423,
+      "rs_slope": 0.424,
       "volume_ratio": null
     },
     {
@@ -1708,16 +1721,16 @@
       "volume_ratio": null
     },
     {
-      "ticker": "DGX",
+      "ticker": "ANF",
       "score": 89.3,
       "phase": 2,
-      "current_price": 271.93,
-      "stop_loss": 259.16,
-      "target_price": 353.52,
-      "risk_reward_ratio": 6.38,
+      "current_price": 186.39,
+      "stop_loss": 172.59,
+      "target_price": 242.31,
+      "risk_reward_ratio": 4.05,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": 0.151,
+      "rs_slope": -0.019,
       "volume_ratio": null
     },
     {
@@ -1734,19 +1747,6 @@
       "volume_ratio": null
     },
     {
-      "ticker": "ANF",
-      "score": 89.2,
-      "phase": 2,
-      "current_price": 185.6,
-      "stop_loss": 172.59,
-      "target_price": 241.28,
-      "risk_reward_ratio": 4.28,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": -0.025,
-      "volume_ratio": null
-    },
-    {
       "ticker": "CHT",
       "score": 89.1,
       "phase": 2,
@@ -1760,16 +1760,16 @@
       "volume_ratio": null
     },
     {
-      "ticker": "EXLS",
-      "score": 88.9,
+      "ticker": "DGX",
+      "score": 89.0,
       "phase": 2,
-      "current_price": 45.45,
-      "stop_loss": 42.77,
-      "target_price": 59.09,
-      "risk_reward_ratio": 5.08,
+      "current_price": 271.21,
+      "stop_loss": 259.16,
+      "target_price": 352.57,
+      "risk_reward_ratio": 6.75,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": -0.068,
+      "rs_slope": 0.148,
       "volume_ratio": null
     },
     {
@@ -1903,19 +1903,6 @@
       "volume_ratio": null
     },
     {
-      "ticker": "BOX",
-      "score": 87.7,
-      "phase": 2,
-      "current_price": 46.04,
-      "stop_loss": 44.03,
-      "target_price": 59.86,
-      "risk_reward_ratio": 6.85,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": -0.224,
-      "volume_ratio": null
-    },
-    {
       "ticker": "TLN",
       "score": 87.7,
       "phase": 2,
@@ -1929,6 +1916,19 @@
       "volume_ratio": null
     },
     {
+      "ticker": "BOX",
+      "score": 87.6,
+      "phase": 2,
+      "current_price": 46.01,
+      "stop_loss": 44.03,
+      "target_price": 59.81,
+      "risk_reward_ratio": 6.97,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": -0.225,
+      "volume_ratio": null
+    },
+    {
       "ticker": "NAVN",
       "score": 87.6,
       "phase": 2,
@@ -1939,6 +1939,19 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": 0.775,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "CPAY",
+      "score": 87.5,
+      "phase": 2,
+      "current_price": 470.85,
+      "stop_loss": 435.28,
+      "target_price": 612.11,
+      "risk_reward_ratio": 3.97,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": 0.103,
       "volume_ratio": null
     },
     {
@@ -1968,16 +1981,16 @@
       "volume_ratio": null
     },
     {
-      "ticker": "CPAY",
+      "ticker": "RVTY",
       "score": 87.4,
       "phase": 2,
-      "current_price": 471.18,
-      "stop_loss": 435.29,
-      "target_price": 612.53,
-      "risk_reward_ratio": 3.94,
+      "current_price": 158.55,
+      "stop_loss": 153.48,
+      "target_price": 206.12,
+      "risk_reward_ratio": 9.38,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": 0.104,
+      "rs_slope": 0.176,
       "volume_ratio": null
     },
     {
@@ -2007,16 +2020,16 @@
       "volume_ratio": null
     },
     {
-      "ticker": "CHD",
+      "ticker": "APG",
       "score": 87.2,
       "phase": 2,
-      "current_price": 110.92,
-      "stop_loss": 107.59,
-      "target_price": 144.2,
-      "risk_reward_ratio": 10.0,
+      "current_price": 46.89,
+      "stop_loss": 43.2,
+      "target_price": 60.96,
+      "risk_reward_ratio": 3.82,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": -0.103,
+      "rs_slope": -0.063,
       "volume_ratio": null
     },
     {
@@ -2046,19 +2059,6 @@
       "volume_ratio": null
     },
     {
-      "ticker": "RVTY",
-      "score": 87.1,
-      "phase": 2,
-      "current_price": 158.55,
-      "stop_loss": 153.48,
-      "target_price": 206.12,
-      "risk_reward_ratio": 9.38,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.176,
-      "volume_ratio": null
-    },
-    {
       "ticker": "VRNS",
       "score": 87.1,
       "phase": 2,
@@ -2072,6 +2072,32 @@
       "volume_ratio": null
     },
     {
+      "ticker": "CHD",
+      "score": 87.0,
+      "phase": 2,
+      "current_price": 110.75,
+      "stop_loss": 107.43,
+      "target_price": 143.98,
+      "risk_reward_ratio": 10.0,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": -0.105,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "HUM",
+      "score": 86.9,
+      "phase": 2,
+      "current_price": 435.11,
+      "stop_loss": 415.94,
+      "target_price": 565.64,
+      "risk_reward_ratio": 6.81,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": 0.249,
+      "volume_ratio": null
+    },
+    {
       "ticker": "ACHC",
       "score": 86.7,
       "phase": 2,
@@ -2082,19 +2108,6 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": -0.029,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "AMT",
-      "score": 86.7,
-      "phase": 2,
-      "current_price": 203.87,
-      "stop_loss": 186.31,
-      "target_price": 265.03,
-      "risk_reward_ratio": 3.48,
-      "entry_quality": "Good",
-      "breakout_price": 193.74,
-      "rs_slope": 0.614,
       "volume_ratio": null
     },
     {
@@ -2137,19 +2150,6 @@
       "volume_ratio": null
     },
     {
-      "ticker": "HUM",
-      "score": 86.5,
-      "phase": 2,
-      "current_price": 435.11,
-      "stop_loss": 416.77,
-      "target_price": 565.64,
-      "risk_reward_ratio": 7.12,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.246,
-      "volume_ratio": null
-    },
-    {
       "ticker": "NRC",
       "score": 86.5,
       "phase": 2,
@@ -2176,16 +2176,16 @@
       "volume_ratio": null
     },
     {
-      "ticker": "APG",
+      "ticker": "AMT",
       "score": 86.4,
       "phase": 2,
-      "current_price": 46.92,
-      "stop_loss": 43.2,
-      "target_price": 61.0,
-      "risk_reward_ratio": 3.78,
+      "current_price": 204.29,
+      "stop_loss": 186.32,
+      "target_price": 265.58,
+      "risk_reward_ratio": 3.41,
       "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": -0.062,
+      "breakout_price": 193.74,
+      "rs_slope": 0.617,
       "volume_ratio": null
     },
     {
@@ -2254,6 +2254,19 @@
       "volume_ratio": null
     },
     {
+      "ticker": "GTN",
+      "score": 85.9,
+      "phase": 2,
+      "current_price": 7.89,
+      "stop_loss": 7.1,
+      "target_price": 10.26,
+      "risk_reward_ratio": 3.0,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": 1.108,
+      "volume_ratio": null
+    },
+    {
       "ticker": "HEI",
       "score": 85.9,
       "phase": 2,
@@ -2264,19 +2277,6 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": -0.025,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "GTN",
-      "score": 85.8,
-      "phase": 2,
-      "current_price": 7.89,
-      "stop_loss": 7.1,
-      "target_price": 10.26,
-      "risk_reward_ratio": 3.0,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 1.108,
       "volume_ratio": null
     },
     {
@@ -2319,6 +2319,19 @@
       "volume_ratio": null
     },
     {
+      "ticker": "AJG",
+      "score": 85.2,
+      "phase": 2,
+      "current_price": 286.67,
+      "stop_loss": 274.44,
+      "target_price": 372.67,
+      "risk_reward_ratio": 7.03,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": -0.144,
+      "volume_ratio": null
+    },
+    {
       "ticker": "LIFE",
       "score": 85.2,
       "phase": 2,
@@ -2345,16 +2358,16 @@
       "volume_ratio": null
     },
     {
-      "ticker": "BAX",
+      "ticker": "CRL",
       "score": 85.0,
       "phase": 2,
-      "current_price": 26.57,
-      "stop_loss": 25.46,
-      "target_price": 34.53,
-      "risk_reward_ratio": 7.23,
+      "current_price": 360.28,
+      "stop_loss": 336.41,
+      "target_price": 468.36,
+      "risk_reward_ratio": 4.53,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": -0.034,
+      "rs_slope": 0.02,
       "volume_ratio": null
     },
     {
@@ -2368,19 +2381,6 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": 0.21,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "CRL",
-      "score": 84.8,
-      "phase": 2,
-      "current_price": 359.62,
-      "stop_loss": 336.39,
-      "target_price": 467.51,
-      "risk_reward_ratio": 4.64,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.018,
       "volume_ratio": null
     },
     {
@@ -2407,19 +2407,6 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": 0.212,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "AJG",
-      "score": 84.7,
-      "phase": 2,
-      "current_price": 286.31,
-      "stop_loss": 274.43,
-      "target_price": 372.2,
-      "risk_reward_ratio": 7.23,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": -0.146,
       "volume_ratio": null
     },
     {
@@ -2452,13 +2439,39 @@
       "ticker": "ADT",
       "score": 84.4,
       "phase": 2,
-      "current_price": 9.99,
+      "current_price": 10.0,
       "stop_loss": 9.7,
-      "target_price": 12.99,
+      "target_price": 13.0,
       "risk_reward_ratio": 10.0,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": 0.076,
+      "rs_slope": 0.077,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "BAX",
+      "score": 84.4,
+      "phase": 2,
+      "current_price": 26.43,
+      "stop_loss": 25.45,
+      "target_price": 34.36,
+      "risk_reward_ratio": 8.11,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": -0.041,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "GIB",
+      "score": 84.1,
+      "phase": 2,
+      "current_price": 85.78,
+      "stop_loss": 81.17,
+      "target_price": 111.51,
+      "risk_reward_ratio": 5.58,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": 0.053,
       "volume_ratio": null
     },
     {
@@ -2475,16 +2488,16 @@
       "volume_ratio": null
     },
     {
-      "ticker": "GIB",
+      "ticker": "CNK",
       "score": 83.9,
       "phase": 2,
-      "current_price": 85.78,
-      "stop_loss": 81.17,
-      "target_price": 111.51,
-      "risk_reward_ratio": 5.58,
+      "current_price": 39.92,
+      "stop_loss": 38.72,
+      "target_price": 51.9,
+      "risk_reward_ratio": 10.0,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": 0.053,
+      "rs_slope": 0.103,
       "volume_ratio": null
     },
     {
@@ -2511,32 +2524,6 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": -0.024,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "CNK",
-      "score": 83.8,
-      "phase": 2,
-      "current_price": 39.89,
-      "stop_loss": 38.69,
-      "target_price": 51.86,
-      "risk_reward_ratio": 10.0,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.102,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "DIS",
-      "score": 83.8,
-      "phase": 2,
-      "current_price": 136.04,
-      "stop_loss": 122.97,
-      "target_price": 176.85,
-      "risk_reward_ratio": 3.12,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.2,
       "volume_ratio": null
     },
     {
@@ -2597,11 +2584,37 @@
       "phase": 2,
       "current_price": 278.85,
       "stop_loss": 264.27,
-      "target_price": 362.5,
+      "target_price": 362.51,
       "risk_reward_ratio": 5.74,
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": 0.029,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "DIS",
+      "score": 83.6,
+      "phase": 2,
+      "current_price": 136.27,
+      "stop_loss": 122.97,
+      "target_price": 177.15,
+      "risk_reward_ratio": 3.07,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": 0.202,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "GEHC",
+      "score": 83.5,
+      "phase": 2,
+      "current_price": 79.63,
+      "stop_loss": 77.24,
+      "target_price": 103.52,
+      "risk_reward_ratio": 10.0,
+      "entry_quality": "Good",
+      "breakout_price": 79.07,
+      "rs_slope": -0.442,
       "volume_ratio": null
     },
     {
@@ -2618,19 +2631,6 @@
       "volume_ratio": null
     },
     {
-      "ticker": "GEHC",
-      "score": 83.4,
-      "phase": 2,
-      "current_price": 79.63,
-      "stop_loss": 77.24,
-      "target_price": 103.52,
-      "risk_reward_ratio": 10.0,
-      "entry_quality": "Good",
-      "breakout_price": 79.07,
-      "rs_slope": -0.442,
-      "volume_ratio": null
-    },
-    {
       "ticker": "ICE",
       "score": 83.4,
       "phase": 2,
@@ -2644,25 +2644,12 @@
       "volume_ratio": null
     },
     {
-      "ticker": "VVV",
-      "score": 83.4,
-      "phase": 2,
-      "current_price": 37.03,
-      "stop_loss": 35.7,
-      "target_price": 48.14,
-      "risk_reward_ratio": 8.33,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": -0.226,
-      "volume_ratio": null
-    },
-    {
       "ticker": "D",
       "score": 83.2,
       "phase": 2,
-      "current_price": 67.01,
-      "stop_loss": 65.0,
-      "target_price": 87.12,
+      "current_price": 66.98,
+      "stop_loss": 64.97,
+      "target_price": 87.07,
       "risk_reward_ratio": 10.0,
       "entry_quality": "Good",
       "breakout_price": null,
@@ -2680,6 +2667,19 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": 0.061,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "VVV",
+      "score": 83.1,
+      "phase": 2,
+      "current_price": 37.03,
+      "stop_loss": 35.7,
+      "target_price": 48.14,
+      "risk_reward_ratio": 8.33,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": -0.226,
       "volume_ratio": null
     },
     {
@@ -2761,21 +2761,8 @@
       "volume_ratio": null
     },
     {
-      "ticker": "GNE",
-      "score": 82.4,
-      "phase": 2,
-      "current_price": 18.65,
-      "stop_loss": 18.09,
-      "target_price": 24.24,
-      "risk_reward_ratio": 10.0,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.142,
-      "volume_ratio": null
-    },
-    {
       "ticker": "MMM",
-      "score": 82.3,
+      "score": 82.5,
       "phase": 2,
       "current_price": 186.99,
       "stop_loss": 180.23,
@@ -2787,16 +2774,16 @@
       "volume_ratio": null
     },
     {
-      "ticker": "NBIX",
-      "score": 82.3,
+      "ticker": "GNE",
+      "score": 82.4,
       "phase": 2,
-      "current_price": 164.42,
-      "stop_loss": 157.75,
-      "target_price": 213.75,
-      "risk_reward_ratio": 7.39,
+      "current_price": 18.65,
+      "stop_loss": 18.09,
+      "target_price": 24.24,
+      "risk_reward_ratio": 10.0,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": -0.183,
+      "rs_slope": 0.142,
       "volume_ratio": null
     },
     {
@@ -2844,11 +2831,24 @@
       "phase": 2,
       "current_price": 17.01,
       "stop_loss": 15.31,
-      "target_price": 22.12,
+      "target_price": 22.11,
       "risk_reward_ratio": 3.0,
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": 1.401,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "NBIX",
+      "score": 82.0,
+      "phase": 2,
+      "current_price": 164.42,
+      "stop_loss": 157.75,
+      "target_price": 213.75,
+      "risk_reward_ratio": 7.39,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": -0.183,
       "volume_ratio": null
     },
     {
@@ -2878,16 +2878,16 @@
       "volume_ratio": null
     },
     {
-      "ticker": "DD",
+      "ticker": "MSI",
       "score": 81.5,
       "phase": 2,
-      "current_price": 152.21,
-      "stop_loss": 146.65,
-      "target_price": 197.88,
-      "risk_reward_ratio": 8.2,
+      "current_price": 568.7,
+      "stop_loss": 530.35,
+      "target_price": 739.31,
+      "risk_reward_ratio": 4.45,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": -0.236,
+      "rs_slope": 0.163,
       "volume_ratio": null
     },
     {
@@ -2930,6 +2930,19 @@
       "volume_ratio": null
     },
     {
+      "ticker": "DD",
+      "score": 81.3,
+      "phase": 2,
+      "current_price": 151.87,
+      "stop_loss": 146.65,
+      "target_price": 197.43,
+      "risk_reward_ratio": 8.73,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": -0.239,
+      "volume_ratio": null
+    },
+    {
       "ticker": "OGE",
       "score": 81.1,
       "phase": 2,
@@ -2956,29 +2969,16 @@
       "volume_ratio": null
     },
     {
-      "ticker": "BLK",
-      "score": 80.9,
+      "ticker": "FIGS",
+      "score": 80.6,
       "phase": 2,
-      "current_price": 1143.14,
-      "stop_loss": 1108.85,
-      "target_price": 1486.08,
-      "risk_reward_ratio": 10.0,
-      "entry_quality": "Good",
-      "breakout_price": 1142.88,
-      "rs_slope": -0.207,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "MSI",
-      "score": 80.9,
-      "phase": 2,
-      "current_price": 568.7,
-      "stop_loss": 530.35,
-      "target_price": 739.31,
-      "risk_reward_ratio": 4.45,
+      "current_price": 23.05,
+      "stop_loss": 21.21,
+      "target_price": 29.96,
+      "risk_reward_ratio": 3.75,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": 0.163,
+      "rs_slope": 0.133,
       "volume_ratio": null
     },
     {
@@ -3086,19 +3086,6 @@
       "volume_ratio": null
     },
     {
-      "ticker": "FIGS",
-      "score": 80.1,
-      "phase": 2,
-      "current_price": 23.09,
-      "stop_loss": 21.21,
-      "target_price": 30.02,
-      "risk_reward_ratio": 3.67,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.136,
-      "volume_ratio": null
-    },
-    {
       "ticker": "III",
       "score": 80.1,
       "phase": 2,
@@ -3190,29 +3177,16 @@
       "volume_ratio": null
     },
     {
-      "ticker": "CBOE",
-      "score": 79.3,
-      "phase": 2,
-      "current_price": 372.36,
-      "stop_loss": 358.31,
-      "target_price": 484.07,
-      "risk_reward_ratio": 7.95,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.142,
-      "volume_ratio": null
-    },
-    {
       "ticker": "ALH",
-      "score": 79.0,
+      "score": 79.2,
       "phase": 2,
-      "current_price": 26.47,
+      "current_price": 26.51,
       "stop_loss": 25.28,
-      "target_price": 34.41,
-      "risk_reward_ratio": 6.69,
+      "target_price": 34.46,
+      "risk_reward_ratio": 6.48,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": 0.197,
+      "rs_slope": 0.199,
       "volume_ratio": null
     },
     {
@@ -3226,6 +3200,19 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": -0.055,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "CCK",
+      "score": 78.5,
+      "phase": 2,
+      "current_price": 122.12,
+      "stop_loss": 118.46,
+      "target_price": 158.76,
+      "risk_reward_ratio": 10.0,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": -0.197,
       "volume_ratio": null
     },
     {
@@ -3243,7 +3230,7 @@
     },
     {
       "ticker": "ADP",
-      "score": 78.3,
+      "score": 78.4,
       "phase": 2,
       "current_price": 317.59,
       "stop_loss": 301.37,
@@ -3255,16 +3242,16 @@
       "volume_ratio": null
     },
     {
-      "ticker": "CCK",
+      "ticker": "ABT",
       "score": 78.3,
       "phase": 2,
-      "current_price": 121.83,
-      "stop_loss": 118.18,
-      "target_price": 158.38,
+      "current_price": 108.03,
+      "stop_loss": 104.79,
+      "target_price": 140.44,
       "risk_reward_ratio": 10.0,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": -0.2,
+      "rs_slope": 0.057,
       "volume_ratio": null
     },
     {
@@ -3307,19 +3294,6 @@
       "volume_ratio": null
     },
     {
-      "ticker": "ABT",
-      "score": 78.2,
-      "phase": 2,
-      "current_price": 108.0,
-      "stop_loss": 104.76,
-      "target_price": 140.41,
-      "risk_reward_ratio": 10.0,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.057,
-      "volume_ratio": null
-    },
-    {
       "ticker": "COKE",
       "score": 78.1,
       "phase": 2,
@@ -3349,13 +3323,13 @@
       "ticker": "ECL",
       "score": 78.0,
       "phase": 2,
-      "current_price": 306.95,
-      "stop_loss": 297.74,
-      "target_price": 399.04,
+      "current_price": 306.82,
+      "stop_loss": 297.62,
+      "target_price": 398.87,
       "risk_reward_ratio": 10.0,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": -0.119,
+      "rs_slope": -0.12,
       "volume_ratio": null
     },
     {
@@ -3425,7 +3399,7 @@
     },
     {
       "ticker": "NTSK",
-      "score": 77.4,
+      "score": 77.5,
       "phase": 2,
       "current_price": 40.01,
       "stop_loss": 36.01,
@@ -3434,6 +3408,32 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": 1.535,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "BMI",
+      "score": 77.2,
+      "phase": 2,
+      "current_price": 159.41,
+      "stop_loss": 153.21,
+      "target_price": 207.23,
+      "risk_reward_ratio": 7.72,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": -0.311,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "SMA",
+      "score": 77.2,
+      "phase": 2,
+      "current_price": 39.58,
+      "stop_loss": 37.79,
+      "target_price": 51.45,
+      "risk_reward_ratio": 6.63,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": -0.148,
       "volume_ratio": null
     },
     {
@@ -3447,19 +3447,6 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": 0.143,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "BMI",
-      "score": 77.0,
-      "phase": 2,
-      "current_price": 159.13,
-      "stop_loss": 153.2,
-      "target_price": 206.87,
-      "risk_reward_ratio": 8.05,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": -0.313,
       "volume_ratio": null
     },
     {
@@ -3486,19 +3473,6 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": -0.049,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "SMA",
-      "score": 76.8,
-      "phase": 2,
-      "current_price": 39.58,
-      "stop_loss": 37.79,
-      "target_price": 51.45,
-      "risk_reward_ratio": 6.63,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": -0.148,
       "volume_ratio": null
     },
     {
@@ -3554,19 +3528,6 @@
       "volume_ratio": null
     },
     {
-      "ticker": "ALSN",
-      "score": 76.3,
-      "phase": 2,
-      "current_price": 125.93,
-      "stop_loss": 118.83,
-      "target_price": 163.71,
-      "risk_reward_ratio": 5.32,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": -0.215,
-      "volume_ratio": null
-    },
-    {
       "ticker": "TCMD",
       "score": 76.3,
       "phase": 2,
@@ -3581,15 +3542,28 @@
     },
     {
       "ticker": "A",
-      "score": 76.1,
+      "score": 76.2,
       "phase": 2,
-      "current_price": 185.21,
-      "stop_loss": 176.33,
-      "target_price": 240.77,
-      "risk_reward_ratio": 6.26,
+      "current_price": 185.35,
+      "stop_loss": 176.34,
+      "target_price": 240.96,
+      "risk_reward_ratio": 6.17,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": 0.134,
+      "rs_slope": 0.135,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "MEDP",
+      "score": 76.2,
+      "phase": 2,
+      "current_price": 650.9,
+      "stop_loss": 631.37,
+      "target_price": 846.17,
+      "risk_reward_ratio": 10.0,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": 0.276,
       "volume_ratio": null
     },
     {
@@ -3609,13 +3583,13 @@
       "ticker": "AIZ",
       "score": 75.8,
       "phase": 2,
-      "current_price": 305.24,
-      "stop_loss": 296.08,
-      "target_price": 396.81,
+      "current_price": 305.41,
+      "stop_loss": 296.25,
+      "target_price": 397.03,
       "risk_reward_ratio": 10.0,
       "entry_quality": "Good",
-      "breakout_price": 304.95,
-      "rs_slope": -0.372,
+      "breakout_price": 304.96,
+      "rs_slope": -0.371,
       "volume_ratio": null
     },
     {
@@ -3632,19 +3606,6 @@
       "volume_ratio": null
     },
     {
-      "ticker": "MEDP",
-      "score": 75.8,
-      "phase": 2,
-      "current_price": 650.9,
-      "stop_loss": 631.37,
-      "target_price": 846.17,
-      "risk_reward_ratio": 10.0,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.276,
-      "volume_ratio": null
-    },
-    {
       "ticker": "MTCH",
       "score": 75.8,
       "phase": 2,
@@ -3655,6 +3616,19 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": 0.133,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "CBOE",
+      "score": 75.7,
+      "phase": 2,
+      "current_price": 373.37,
+      "stop_loss": 358.31,
+      "target_price": 485.38,
+      "risk_reward_ratio": 7.44,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": 0.145,
       "volume_ratio": null
     },
     {
@@ -3684,6 +3658,19 @@
       "volume_ratio": null
     },
     {
+      "ticker": "ACEL",
+      "score": 75.5,
+      "phase": 2,
+      "current_price": 13.25,
+      "stop_loss": 12.82,
+      "target_price": 17.23,
+      "risk_reward_ratio": 9.15,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": -0.173,
+      "volume_ratio": null
+    },
+    {
       "ticker": "SARO",
       "score": 75.5,
       "phase": 2,
@@ -3710,29 +3697,16 @@
       "volume_ratio": null
     },
     {
-      "ticker": "ACEL",
-      "score": 75.3,
-      "phase": 2,
-      "current_price": 13.23,
-      "stop_loss": 12.82,
-      "target_price": 17.21,
-      "risk_reward_ratio": 9.47,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": -0.175,
-      "volume_ratio": null
-    },
-    {
       "ticker": "CURB",
-      "score": 75.2,
+      "score": 75.4,
       "phase": 2,
-      "current_price": 29.7,
+      "current_price": 29.74,
       "stop_loss": 28.5,
-      "target_price": 38.61,
-      "risk_reward_ratio": 7.43,
+      "target_price": 38.66,
+      "risk_reward_ratio": 7.2,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": 0.173,
+      "rs_slope": 0.175,
       "volume_ratio": null
     },
     {
@@ -3749,19 +3723,6 @@
       "volume_ratio": null
     },
     {
-      "ticker": "DIN",
-      "score": 74.9,
-      "phase": 2,
-      "current_price": 36.33,
-      "stop_loss": 35.11,
-      "target_price": 47.23,
-      "risk_reward_ratio": 8.9,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": -0.102,
-      "volume_ratio": null
-    },
-    {
       "ticker": "JLL",
       "score": 74.9,
       "phase": 2,
@@ -3772,19 +3733,6 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": -0.336,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "CACI",
-      "score": 74.8,
-      "phase": 2,
-      "current_price": 708.41,
-      "stop_loss": 673.15,
-      "target_price": 920.93,
-      "risk_reward_ratio": 6.03,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.541,
       "volume_ratio": null
     },
     {
@@ -3840,6 +3788,19 @@
       "volume_ratio": null
     },
     {
+      "ticker": "CACI",
+      "score": 74.4,
+      "phase": 2,
+      "current_price": 705.56,
+      "stop_loss": 673.15,
+      "target_price": 917.23,
+      "risk_reward_ratio": 6.53,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": 0.535,
+      "volume_ratio": null
+    },
+    {
       "ticker": "MSCI",
       "score": 74.4,
       "phase": 2,
@@ -3850,6 +3811,19 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": -0.068,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "DIN",
+      "score": 74.3,
+      "phase": 2,
+      "current_price": 36.16,
+      "stop_loss": 35.08,
+      "target_price": 47.01,
+      "risk_reward_ratio": 10.0,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": -0.108,
       "volume_ratio": null
     },
     {
@@ -3892,19 +3866,6 @@
       "volume_ratio": null
     },
     {
-      "ticker": "CALY",
-      "score": 74.1,
-      "phase": 2,
-      "current_price": 17.14,
-      "stop_loss": 16.42,
-      "target_price": 22.28,
-      "risk_reward_ratio": 7.12,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.118,
-      "volume_ratio": null
-    },
-    {
       "ticker": "EWTX",
       "score": 74.1,
       "phase": 2,
@@ -3915,6 +3876,19 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": -0.588,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "FLS",
+      "score": 74.0,
+      "phase": 2,
+      "current_price": 84.65,
+      "stop_loss": 78.85,
+      "target_price": 110.05,
+      "risk_reward_ratio": 4.38,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": -0.175,
       "volume_ratio": null
     },
     {
@@ -3944,16 +3918,29 @@
       "volume_ratio": null
     },
     {
-      "ticker": "FLS",
-      "score": 73.7,
+      "ticker": "CALY",
+      "score": 73.9,
       "phase": 2,
-      "current_price": 84.65,
-      "stop_loss": 79.05,
-      "target_price": 110.05,
-      "risk_reward_ratio": 4.54,
+      "current_price": 17.11,
+      "stop_loss": 16.42,
+      "target_price": 22.24,
+      "risk_reward_ratio": 7.41,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": -0.179,
+      "rs_slope": 0.115,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "FCN",
+      "score": 73.7,
+      "phase": 2,
+      "current_price": 207.39,
+      "stop_loss": 201.17,
+      "target_price": 269.61,
+      "risk_reward_ratio": 10.0,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": -0.085,
       "volume_ratio": null
     },
     {
@@ -3967,19 +3954,6 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": -0.352,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "FCN",
-      "score": 73.6,
-      "phase": 2,
-      "current_price": 207.12,
-      "stop_loss": 200.91,
-      "target_price": 269.26,
-      "risk_reward_ratio": 10.0,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": -0.087,
       "volume_ratio": null
     },
     {
@@ -4006,19 +3980,6 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": 1.308,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "CCI",
-      "score": 73.2,
-      "phase": 2,
-      "current_price": 91.57,
-      "stop_loss": 84.37,
-      "target_price": 119.04,
-      "risk_reward_ratio": 3.81,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.584,
       "volume_ratio": null
     },
     {
@@ -4061,6 +4022,19 @@
       "volume_ratio": null
     },
     {
+      "ticker": "RSG",
+      "score": 72.9,
+      "phase": 2,
+      "current_price": 248.44,
+      "stop_loss": 240.99,
+      "target_price": 322.97,
+      "risk_reward_ratio": 10.0,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": -0.122,
+      "volume_ratio": null
+    },
+    {
       "ticker": "VTRS",
       "score": 72.9,
       "phase": 2,
@@ -4071,6 +4045,19 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": -0.132,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "CCI",
+      "score": 72.8,
+      "phase": 2,
+      "current_price": 91.89,
+      "stop_loss": 84.38,
+      "target_price": 119.46,
+      "risk_reward_ratio": 3.67,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": 0.589,
       "volume_ratio": null
     },
     {
@@ -4088,41 +4075,15 @@
     },
     {
       "ticker": "CSL",
-      "score": 72.7,
+      "score": 72.5,
       "phase": 2,
-      "current_price": 400.39,
+      "current_price": 399.68,
       "stop_loss": 386.14,
-      "target_price": 520.51,
-      "risk_reward_ratio": 8.43,
+      "target_price": 519.58,
+      "risk_reward_ratio": 8.86,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": -0.222,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "RSG",
-      "score": 72.7,
-      "phase": 2,
-      "current_price": 248.44,
-      "stop_loss": 240.99,
-      "target_price": 322.97,
-      "risk_reward_ratio": 10.0,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": -0.122,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "CMG",
-      "score": 72.2,
-      "phase": 2,
-      "current_price": 37.31,
-      "stop_loss": 34.57,
-      "target_price": 48.5,
-      "risk_reward_ratio": 4.09,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": -0.257,
+      "rs_slope": -0.225,
       "volume_ratio": null
     },
     {
@@ -4162,6 +4123,19 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": 0.171,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "CMG",
+      "score": 71.8,
+      "phase": 2,
+      "current_price": 37.17,
+      "stop_loss": 34.57,
+      "target_price": 48.32,
+      "risk_reward_ratio": 4.29,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": -0.262,
       "volume_ratio": null
     },
     {
@@ -4300,8 +4274,8 @@
       "phase": 2,
       "current_price": 30.83,
       "stop_loss": 29.53,
-      "target_price": 40.07,
-      "risk_reward_ratio": 7.12,
+      "target_price": 40.08,
+      "risk_reward_ratio": 7.1,
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": 0.572,
@@ -4334,19 +4308,6 @@
       "volume_ratio": null
     },
     {
-      "ticker": "COMP",
-      "score": 69.6,
-      "phase": 2,
-      "current_price": 10.49,
-      "stop_loss": 10.04,
-      "target_price": 13.64,
-      "risk_reward_ratio": 6.97,
-      "entry_quality": "Extended",
-      "breakout_price": null,
-      "rs_slope": -0.307,
-      "volume_ratio": null
-    },
-    {
       "ticker": "OHI",
       "score": 69.6,
       "phase": 2,
@@ -4364,12 +4325,25 @@
       "score": 69.5,
       "phase": 2,
       "current_price": 61.71,
-      "stop_loss": 59.85,
+      "stop_loss": 59.86,
       "target_price": 80.22,
       "risk_reward_ratio": 10.0,
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": 0.024,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "COMP",
+      "score": 69.5,
+      "phase": 2,
+      "current_price": 10.48,
+      "stop_loss": 10.04,
+      "target_price": 13.62,
+      "risk_reward_ratio": 7.12,
+      "entry_quality": "Extended",
+      "breakout_price": null,
+      "rs_slope": -0.308,
       "volume_ratio": null
     },
     {
@@ -4389,26 +4363,26 @@
       "ticker": "BDX",
       "score": 69.4,
       "phase": 2,
-      "current_price": 212.38,
+      "current_price": 212.41,
       "stop_loss": 205.45,
-      "target_price": 276.1,
-      "risk_reward_ratio": 9.19,
+      "target_price": 276.13,
+      "risk_reward_ratio": 9.16,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": -0.174,
+      "rs_slope": -0.173,
       "volume_ratio": null
     },
     {
-      "ticker": "BCO",
+      "ticker": "BRO",
       "score": 69.3,
       "phase": 2,
-      "current_price": 130.77,
-      "stop_loss": 119.94,
-      "target_price": 170.0,
-      "risk_reward_ratio": 3.62,
+      "current_price": 74.2,
+      "stop_loss": 71.85,
+      "target_price": 96.46,
+      "risk_reward_ratio": 9.49,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": 0.157,
+      "rs_slope": -0.283,
       "volume_ratio": null
     },
     {
@@ -4422,6 +4396,19 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": 0.077,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "BCO",
+      "score": 69.2,
+      "phase": 2,
+      "current_price": 130.87,
+      "stop_loss": 119.94,
+      "target_price": 170.13,
+      "risk_reward_ratio": 3.59,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": 0.158,
       "volume_ratio": null
     },
     {
@@ -4451,29 +4438,16 @@
       "volume_ratio": null
     },
     {
-      "ticker": "BRO",
-      "score": 68.8,
-      "phase": 2,
-      "current_price": 74.15,
-      "stop_loss": 71.85,
-      "target_price": 96.4,
-      "risk_reward_ratio": 9.69,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": -0.284,
-      "volume_ratio": null
-    },
-    {
       "ticker": "EAT",
       "score": 68.8,
       "phase": 2,
-      "current_price": 219.42,
-      "stop_loss": 203.1,
-      "target_price": 285.25,
-      "risk_reward_ratio": 4.03,
+      "current_price": 219.72,
+      "stop_loss": 203.11,
+      "target_price": 285.64,
+      "risk_reward_ratio": 3.97,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": 0.111,
+      "rs_slope": 0.113,
       "volume_ratio": null
     },
     {
@@ -4504,7 +4478,7 @@
     },
     {
       "ticker": "SG",
-      "score": 67.8,
+      "score": 67.7,
       "phase": 2,
       "current_price": 12.28,
       "stop_loss": 11.91,
@@ -4530,9 +4504,9 @@
     },
     {
       "ticker": "DRI",
-      "score": 67.1,
+      "score": 67.3,
       "phase": 2,
-      "current_price": 244.87,
+      "current_price": 244.86,
       "stop_loss": 228.02,
       "target_price": 318.32,
       "risk_reward_ratio": 4.36,
@@ -4545,26 +4519,13 @@
       "ticker": "ATEN",
       "score": 67.0,
       "phase": 2,
-      "current_price": 45.9,
-      "stop_loss": 41.31,
-      "target_price": 59.67,
+      "current_price": 46.05,
+      "stop_loss": 41.44,
+      "target_price": 59.86,
       "risk_reward_ratio": 3.0,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": 1.886,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "BOBS",
-      "score": 66.9,
-      "phase": 2,
-      "current_price": 18.9,
-      "stop_loss": 18.33,
-      "target_price": 24.57,
-      "risk_reward_ratio": 10.0,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": -0.489,
+      "rs_slope": 1.891,
       "volume_ratio": null
     },
     {
@@ -4581,6 +4542,19 @@
       "volume_ratio": null
     },
     {
+      "ticker": "BOBS",
+      "score": 66.4,
+      "phase": 2,
+      "current_price": 18.81,
+      "stop_loss": 18.25,
+      "target_price": 24.45,
+      "risk_reward_ratio": 10.0,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": -0.496,
+      "volume_ratio": null
+    },
+    {
       "ticker": "SKWD",
       "score": 66.3,
       "phase": 2,
@@ -4591,6 +4565,19 @@
       "entry_quality": "Good",
       "breakout_price": null,
       "rs_slope": -0.053,
+      "volume_ratio": null
+    },
+    {
+      "ticker": "PSA",
+      "score": 66.1,
+      "phase": 2,
+      "current_price": 327.18,
+      "stop_loss": 317.36,
+      "target_price": 425.33,
+      "risk_reward_ratio": 10.0,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": -0.129,
       "volume_ratio": null
     },
     {
@@ -4607,29 +4594,16 @@
       "volume_ratio": null
     },
     {
-      "ticker": "PSA",
-      "score": 65.9,
-      "phase": 2,
-      "current_price": 327.18,
-      "stop_loss": 317.36,
-      "target_price": 425.33,
-      "risk_reward_ratio": 10.0,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": -0.129,
-      "volume_ratio": null
-    },
-    {
       "ticker": "EE",
       "score": 65.8,
       "phase": 2,
-      "current_price": 42.45,
-      "stop_loss": 38.21,
-      "target_price": 55.19,
+      "current_price": 42.5,
+      "stop_loss": 38.25,
+      "target_price": 55.25,
       "risk_reward_ratio": 3.0,
       "entry_quality": "Good",
       "breakout_price": null,
-      "rs_slope": 0.736,
+      "rs_slope": 0.738,
       "volume_ratio": null
     },
     {
@@ -4672,6 +4646,19 @@
       "volume_ratio": null
     },
     {
+      "ticker": "VERX",
+      "score": 63.7,
+      "phase": 2,
+      "current_price": 17.41,
+      "stop_loss": 16.73,
+      "target_price": 22.63,
+      "risk_reward_ratio": 7.69,
+      "entry_quality": "Good",
+      "breakout_price": null,
+      "rs_slope": -0.531,
+      "volume_ratio": null
+    },
+    {
       "ticker": "IRD",
       "score": 63.6,
       "phase": 2,
@@ -4682,19 +4669,6 @@
       "entry_quality": "Extended",
       "breakout_price": null,
       "rs_slope": 1.933,
-      "volume_ratio": null
-    },
-    {
-      "ticker": "VERX",
-      "score": 63.5,
-      "phase": 2,
-      "current_price": 17.41,
-      "stop_loss": 16.73,
-      "target_price": 22.63,
-      "risk_reward_ratio": 7.69,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": -0.531,
       "volume_ratio": null
     },
     {
@@ -4750,19 +4724,6 @@
       "volume_ratio": null
     },
     {
-      "ticker": "SCII",
-      "score": 62.6,
-      "phase": 2,
-      "current_price": 10.3,
-      "stop_loss": 9.99,
-      "target_price": 13.39,
-      "risk_reward_ratio": 10.0,
-      "entry_quality": "Good",
-      "breakout_price": null,
-      "rs_slope": 0.11,
-      "volume_ratio": null
-    },
-    {
       "ticker": "PAA",
       "score": 61.2,
       "phase": 2,
@@ -4790,7 +4751,7 @@
     },
     {
       "ticker": "RMD",
-      "score": 60.7,
+      "score": 60.8,
       "phase": 2,
       "current_price": 243.21,
       "stop_loss": 235.91,
@@ -4803,6 +4764,19 @@
     }
   ],
   "sell_signals": [
+    {
+      "ticker": "ALKT",
+      "score": 100,
+      "phase": 4,
+      "current_price": 12.29,
+      "stop_loss": null,
+      "target_price": null,
+      "risk_reward_ratio": null,
+      "entry_quality": null,
+      "breakout_price": null,
+      "rs_slope": -0.367,
+      "volume_ratio": 1.54
+    },
     {
       "ticker": "GSHD",
       "score": 82,
@@ -4827,7 +4801,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -3.079,
-      "volume_ratio": 0.29
+      "volume_ratio": 0.61
     },
     {
       "ticker": "BKV",
@@ -4839,7 +4813,7 @@
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -2.081,
+      "rs_slope": -2.082,
       "volume_ratio": 0.15
     },
     {
@@ -4872,13 +4846,13 @@
       "ticker": "DFH",
       "score": 80,
       "phase": 4,
-      "current_price": 6.45,
+      "current_price": 6.43,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -4.362,
+      "rs_slope": -4.367,
       "volume_ratio": 0.51
     },
     {
@@ -4905,7 +4879,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -2.974,
-      "volume_ratio": 0.22
+      "volume_ratio": 0.23
     },
     {
       "ticker": "JOUT",
@@ -5009,7 +4983,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -4.595,
-      "volume_ratio": 0.31
+      "volume_ratio": 0.37
     },
     {
       "ticker": "SNDX",
@@ -5041,52 +5015,52 @@
       "ticker": "AAP",
       "score": 77,
       "phase": 4,
-      "current_price": 36.72,
+      "current_price": 36.36,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -1.711,
-      "volume_ratio": 0.53
+      "rs_slope": -1.735,
+      "volume_ratio": 0.56
     },
     {
       "ticker": "ACI",
       "score": 77,
       "phase": 4,
-      "current_price": 11.15,
+      "current_price": 11.1,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -1.535,
+      "rs_slope": -1.545,
       "volume_ratio": 0.33
     },
     {
       "ticker": "AGIO",
       "score": 77,
       "phase": 4,
-      "current_price": 29.93,
+      "current_price": 29.94,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -1.1,
+      "rs_slope": -1.099,
       "volume_ratio": 0.27
     },
     {
       "ticker": "APAM",
       "score": 77,
       "phase": 4,
-      "current_price": 31.72,
+      "current_price": 31.74,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -1.223,
+      "rs_slope": -1.221,
       "volume_ratio": 0.32
     },
     {
@@ -5100,7 +5074,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -1.442,
-      "volume_ratio": 0.48
+      "volume_ratio": 0.49
     },
     {
       "ticker": "AVBP",
@@ -5113,19 +5087,19 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -1.17,
-      "volume_ratio": 0.87
+      "volume_ratio": 0.97
     },
     {
       "ticker": "BCC",
       "score": 77,
       "phase": 4,
-      "current_price": 55.74,
+      "current_price": 55.6,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -1.448,
+      "rs_slope": -1.454,
       "volume_ratio": 0.32
     },
     {
@@ -5145,20 +5119,20 @@
       "ticker": "CBT",
       "score": 77,
       "phase": 4,
-      "current_price": 63.27,
+      "current_price": 63.22,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -1.354,
+      "rs_slope": -1.356,
       "volume_ratio": 0.29
     },
     {
       "ticker": "CCS",
       "score": 77,
       "phase": 4,
-      "current_price": 43.26,
+      "current_price": 43.25,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
@@ -5210,27 +5184,14 @@
       "ticker": "CRK",
       "score": 77,
       "phase": 4,
-      "current_price": 10.76,
+      "current_price": 10.75,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -1.203,
+      "rs_slope": -1.205,
       "volume_ratio": 0.36
-    },
-    {
-      "ticker": "CX",
-      "score": 77,
-      "phase": 4,
-      "current_price": 9.14,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward_ratio": null,
-      "entry_quality": null,
-      "breakout_price": null,
-      "rs_slope": -1.002,
-      "volume_ratio": 0.28
     },
     {
       "ticker": "CYTK",
@@ -5249,13 +5210,13 @@
       "ticker": "DAKT",
       "score": 77,
       "phase": 4,
-      "current_price": 14.36,
+      "current_price": 14.37,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -1.896,
+      "rs_slope": -1.895,
       "volume_ratio": 0.11
     },
     {
@@ -5334,7 +5295,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -1.353,
-      "volume_ratio": 0.45
+      "volume_ratio": 0.46
     },
     {
       "ticker": "HL",
@@ -5360,7 +5321,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -1.072,
-      "volume_ratio": 0.29
+      "volume_ratio": 0.3
     },
     {
       "ticker": "HUBS",
@@ -5373,7 +5334,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -1.567,
-      "volume_ratio": 0.26
+      "volume_ratio": 0.43
     },
     {
       "ticker": "HUN",
@@ -5490,7 +5451,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -1.113,
-      "volume_ratio": 0.33
+      "volume_ratio": 0.41
     },
     {
       "ticker": "NX",
@@ -5620,7 +5581,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -1.014,
-      "volume_ratio": 0.29
+      "volume_ratio": 0.43
     },
     {
       "ticker": "SHOO",
@@ -5633,7 +5594,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -1.093,
-      "volume_ratio": 0.24
+      "volume_ratio": 0.32
     },
     {
       "ticker": "SPB",
@@ -5711,7 +5672,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -1.162,
-      "volume_ratio": 0.38
+      "volume_ratio": 0.39
     },
     {
       "ticker": "WSBC",
@@ -5736,8 +5697,8 @@
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.958,
-      "volume_ratio": 0.41
+      "rs_slope": -0.959,
+      "volume_ratio": 0.48
     },
     {
       "ticker": "ACLS",
@@ -5763,7 +5724,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.575,
-      "volume_ratio": 0.34
+      "volume_ratio": 0.38
     },
     {
       "ticker": "AGCC",
@@ -5782,39 +5743,26 @@
       "ticker": "AGO",
       "score": 75,
       "phase": 4,
-      "current_price": 65.96,
+      "current_price": 65.98,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.692,
+      "rs_slope": -0.691,
       "volume_ratio": 0.44
-    },
-    {
-      "ticker": "ALKT",
-      "score": 75,
-      "phase": 4,
-      "current_price": 12.29,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward_ratio": null,
-      "entry_quality": null,
-      "breakout_price": null,
-      "rs_slope": -0.367,
-      "volume_ratio": 0.39
     },
     {
       "ticker": "AX",
       "score": 75,
       "phase": 4,
-      "current_price": 80.89,
+      "current_price": 80.82,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.448,
+      "rs_slope": -0.45,
       "volume_ratio": 0.33
     },
     {
@@ -5834,13 +5782,13 @@
       "ticker": "BANC",
       "score": 75,
       "phase": 4,
-      "current_price": 14.63,
+      "current_price": 14.65,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.652,
+      "rs_slope": -0.649,
       "volume_ratio": 0.25
     },
     {
@@ -5906,7 +5854,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.41,
-      "volume_ratio": 0.27
+      "volume_ratio": 0.28
     },
     {
       "ticker": "BIOA",
@@ -5925,14 +5873,14 @@
       "ticker": "BKE",
       "score": 75,
       "phase": 4,
-      "current_price": 39.67,
+      "current_price": 39.66,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.505,
-      "volume_ratio": 0.38
+      "rs_slope": -0.506,
+      "volume_ratio": 0.39
     },
     {
       "ticker": "BL",
@@ -6003,13 +5951,13 @@
       "ticker": "BURL",
       "score": 75,
       "phase": 4,
-      "current_price": 215.58,
+      "current_price": 215.74,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.219,
+      "rs_slope": -0.217,
       "volume_ratio": 0.43
     },
     {
@@ -6029,13 +5977,13 @@
       "ticker": "BV",
       "score": 75,
       "phase": 4,
-      "current_price": 9.3,
+      "current_price": 9.26,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.81,
+      "rs_slope": -0.82,
       "volume_ratio": 0.16
     },
     {
@@ -6055,27 +6003,27 @@
       "ticker": "CBAN",
       "score": 75,
       "phase": 4,
-      "current_price": 17.13,
+      "current_price": 17.18,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.863,
+      "rs_slope": -0.856,
       "volume_ratio": 0.31
     },
     {
       "ticker": "CC",
       "score": 75,
       "phase": 4,
-      "current_price": 11.09,
+      "current_price": 11.0,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.78,
-      "volume_ratio": 0.18
+      "rs_slope": -0.799,
+      "volume_ratio": 0.19
     },
     {
       "ticker": "CDE",
@@ -6087,7 +6035,7 @@
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.818,
+      "rs_slope": -0.819,
       "volume_ratio": 0.24
     },
     {
@@ -6101,32 +6049,45 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.335,
-      "volume_ratio": 0.4
+      "volume_ratio": 0.45
     },
     {
-      "ticker": "CFG",
+      "ticker": "CF",
       "score": 75,
       "phase": 4,
-      "current_price": 55.91,
+      "current_price": 110.72,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.665,
+      "rs_slope": -0.801,
+      "volume_ratio": 0.24
+    },
+    {
+      "ticker": "CFG",
+      "score": 75,
+      "phase": 4,
+      "current_price": 55.92,
+      "stop_loss": null,
+      "target_price": null,
+      "risk_reward_ratio": null,
+      "entry_quality": null,
+      "breakout_price": null,
+      "rs_slope": -0.664,
       "volume_ratio": 0.34
     },
     {
       "ticker": "CION",
       "score": 75,
       "phase": 4,
-      "current_price": 5.43,
+      "current_price": 5.42,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.597,
+      "rs_slope": -0.604,
       "volume_ratio": 0.48
     },
     {
@@ -6146,39 +6107,39 @@
       "ticker": "CMP",
       "score": 75,
       "phase": 4,
-      "current_price": 19.97,
+      "current_price": 19.94,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.779,
+      "rs_slope": -0.782,
       "volume_ratio": 0.23
     },
     {
       "ticker": "CNM",
       "score": 75,
       "phase": 4,
-      "current_price": 38.48,
+      "current_price": 38.46,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.582,
+      "rs_slope": -0.584,
       "volume_ratio": 0.24
     },
     {
       "ticker": "CNS",
       "score": 75,
       "phase": 4,
-      "current_price": 63.1,
+      "current_price": 62.91,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.901,
+      "rs_slope": -0.908,
       "volume_ratio": 0.21
     },
     {
@@ -6224,52 +6185,65 @@
       "ticker": "CVS",
       "score": 75,
       "phase": 4,
-      "current_price": 80.23,
+      "current_price": 80.43,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.718,
-      "volume_ratio": 0.33
+      "rs_slope": -0.712,
+      "volume_ratio": 0.37
+    },
+    {
+      "ticker": "CX",
+      "score": 75,
+      "phase": 4,
+      "current_price": 9.15,
+      "stop_loss": null,
+      "target_price": null,
+      "risk_reward_ratio": null,
+      "entry_quality": null,
+      "breakout_price": null,
+      "rs_slope": -0.998,
+      "volume_ratio": 0.28
     },
     {
       "ticker": "DDS",
       "score": 75,
       "phase": 4,
-      "current_price": 455.13,
+      "current_price": 450.74,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.87,
+      "rs_slope": -0.894,
       "volume_ratio": 0.46
     },
     {
       "ticker": "DECK",
       "score": 75,
       "phase": 4,
-      "current_price": 76.38,
+      "current_price": 76.37,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.396,
-      "volume_ratio": 0.25
+      "rs_slope": -0.397,
+      "volume_ratio": 0.38
     },
     {
       "ticker": "DLX",
       "score": 75,
       "phase": 4,
-      "current_price": 21.8,
+      "current_price": 21.78,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.032,
+      "rs_slope": -0.034,
       "volume_ratio": 0.16
     },
     {
@@ -6283,59 +6257,59 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.784,
-      "volume_ratio": 0.25
+      "volume_ratio": 0.26
     },
     {
       "ticker": "EMN",
       "score": 75,
       "phase": 4,
-      "current_price": 55.92,
+      "current_price": 55.85,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.71,
-      "volume_ratio": 0.26
+      "rs_slope": -0.713,
+      "volume_ratio": 0.53
     },
     {
       "ticker": "FBK",
       "score": 75,
       "phase": 4,
-      "current_price": 44.89,
+      "current_price": 44.81,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.991,
+      "rs_slope": -0.995,
       "volume_ratio": 0.25
     },
     {
       "ticker": "FG",
       "score": 75,
       "phase": 4,
-      "current_price": 19.43,
+      "current_price": 19.5,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.664,
+      "rs_slope": -0.656,
       "volume_ratio": 0.23
     },
     {
       "ticker": "FHN",
       "score": 75,
       "phase": 4,
-      "current_price": 20.52,
+      "current_price": 20.53,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.502,
-      "volume_ratio": 0.31
+      "volume_ratio": 0.41
     },
     {
       "ticker": "FIBK",
@@ -6354,26 +6328,26 @@
       "ticker": "FICO",
       "score": 75,
       "phase": 4,
-      "current_price": 635.99,
+      "current_price": 635.17,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.395,
-      "volume_ratio": 0.23
+      "rs_slope": -0.398,
+      "volume_ratio": 0.27
     },
     {
       "ticker": "FITB",
       "score": 75,
       "phase": 4,
-      "current_price": 47.31,
+      "current_price": 47.27,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.603,
+      "rs_slope": -0.605,
       "volume_ratio": 0.2
     },
     {
@@ -6400,7 +6374,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.714,
-      "volume_ratio": 0.47
+      "volume_ratio": 0.48
     },
     {
       "ticker": "FORM",
@@ -6517,7 +6491,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.994,
-      "volume_ratio": 0.24
+      "volume_ratio": 0.44
     },
     {
       "ticker": "GLUE",
@@ -6530,7 +6504,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.933,
-      "volume_ratio": 0.64
+      "volume_ratio": 0.65
     },
     {
       "ticker": "HFWA",
@@ -6595,7 +6569,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.776,
-      "volume_ratio": 0.26
+      "volume_ratio": 0.27
     },
     {
       "ticker": "HTO",
@@ -6608,7 +6582,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.927,
-      "volume_ratio": 0.24
+      "volume_ratio": 0.3
     },
     {
       "ticker": "IDYA",
@@ -6647,7 +6621,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.782,
-      "volume_ratio": 0.24
+      "volume_ratio": 0.25
     },
     {
       "ticker": "IMO",
@@ -6660,7 +6634,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.686,
-      "volume_ratio": 0.18
+      "volume_ratio": 0.24
     },
     {
       "ticker": "INBX",
@@ -6699,7 +6673,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.243,
-      "volume_ratio": 0.64
+      "volume_ratio": 0.66
     },
     {
       "ticker": "IP",
@@ -6712,7 +6686,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.843,
-      "volume_ratio": 0.25
+      "volume_ratio": 0.37
     },
     {
       "ticker": "IPX",
@@ -6738,7 +6712,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.68,
-      "volume_ratio": 0.29
+      "volume_ratio": 0.3
     },
     {
       "ticker": "KLAC",
@@ -6803,7 +6777,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.735,
-      "volume_ratio": 0.33
+      "volume_ratio": 0.4
     },
     {
       "ticker": "MAMA",
@@ -6959,7 +6933,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.658,
-      "volume_ratio": 0.32
+      "volume_ratio": 0.33
     },
     {
       "ticker": "NNE",
@@ -7010,7 +6984,7 @@
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.592,
+      "rs_slope": -0.591,
       "volume_ratio": 0.22
     },
     {
@@ -7154,7 +7128,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.156,
-      "volume_ratio": 0.29
+      "volume_ratio": 0.31
     },
     {
       "ticker": "PFS",
@@ -7258,7 +7232,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.132,
-      "volume_ratio": 0.35
+      "volume_ratio": 0.46
     },
     {
       "ticker": "RAPP",
@@ -7544,7 +7518,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.697,
-      "volume_ratio": 0.22
+      "volume_ratio": 0.23
     },
     {
       "ticker": "UNF",
@@ -7570,7 +7544,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.669,
-      "volume_ratio": 0.25
+      "volume_ratio": 0.33
     },
     {
       "ticker": "USCB",
@@ -7622,7 +7596,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.392,
-      "volume_ratio": 0.29
+      "volume_ratio": 0.3
     },
     {
       "ticker": "VLGEA",
@@ -7661,7 +7635,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.429,
-      "volume_ratio": 0.38
+      "volume_ratio": 0.4
     },
     {
       "ticker": "WLK",
@@ -7687,7 +7661,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.829,
-      "volume_ratio": 0.3
+      "volume_ratio": 0.31
     },
     {
       "ticker": "ZION",
@@ -7791,20 +7765,20 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.022,
-      "volume_ratio": 0.28
+      "volume_ratio": 0.33
     },
     {
       "ticker": "AGCO",
       "score": 70,
       "phase": 4,
-      "current_price": 100.14,
+      "current_price": 100.16,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.517,
-      "volume_ratio": 0.29
+      "rs_slope": -0.516,
+      "volume_ratio": 0.3
     },
     {
       "ticker": "ALAB",
@@ -7817,7 +7791,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": 1.159,
-      "volume_ratio": 0.28
+      "volume_ratio": 0.3
     },
     {
       "ticker": "ALNY",
@@ -7849,14 +7823,14 @@
       "ticker": "ARE",
       "score": 70,
       "phase": 4,
-      "current_price": 40.02,
+      "current_price": 40.16,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.025,
-      "volume_ratio": 0.2
+      "rs_slope": -0.016,
+      "volume_ratio": 0.21
     },
     {
       "ticker": "ASTS",
@@ -7869,72 +7843,72 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": 0.62,
-      "volume_ratio": 0.52
+      "volume_ratio": 0.53
     },
     {
       "ticker": "AXP",
       "score": 70,
       "phase": 4,
-      "current_price": 306.54,
+      "current_price": 306.66,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.376,
-      "volume_ratio": 0.36
+      "rs_slope": -0.375,
+      "volume_ratio": 0.37
     },
     {
       "ticker": "AZZ",
       "score": 70,
       "phase": 4,
-      "current_price": 126.39,
+      "current_price": 126.09,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.29,
-      "volume_ratio": 0.3
+      "rs_slope": -0.296,
+      "volume_ratio": 0.31
     },
     {
       "ticker": "BA",
       "score": 70,
       "phase": 4,
-      "current_price": 161.86,
+      "current_price": 162.22,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.442,
-      "volume_ratio": 0.34
+      "rs_slope": -0.437,
+      "volume_ratio": 0.37
     },
     {
       "ticker": "BAC",
       "score": 70,
       "phase": 4,
-      "current_price": 47.4,
+      "current_price": 47.45,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.075,
-      "volume_ratio": 0.29
+      "rs_slope": -0.073,
+      "volume_ratio": 0.3
     },
     {
       "ticker": "BBVA",
       "score": 70,
       "phase": 4,
-      "current_price": 23.31,
+      "current_price": 23.35,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.489,
-      "volume_ratio": 0.33
+      "rs_slope": -0.484,
+      "volume_ratio": 0.34
     },
     {
       "ticker": "BCS",
@@ -7946,33 +7920,46 @@
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.456,
+      "rs_slope": -0.457,
       "volume_ratio": 0.28
+    },
+    {
+      "ticker": "BWA",
+      "score": 70,
+      "phase": 4,
+      "current_price": 50.01,
+      "stop_loss": null,
+      "target_price": null,
+      "risk_reward_ratio": null,
+      "entry_quality": null,
+      "breakout_price": null,
+      "rs_slope": -0.257,
+      "volume_ratio": 0.22
     },
     {
       "ticker": "C",
       "score": 70,
       "phase": 4,
-      "current_price": 112.11,
+      "current_price": 112.22,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.411,
-      "volume_ratio": 0.3
+      "rs_slope": -0.409,
+      "volume_ratio": 0.32
     },
     {
       "ticker": "CAL",
       "score": 70,
       "phase": 4,
-      "current_price": 9.27,
+      "current_price": 9.22,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": 0.1,
+      "rs_slope": 0.107,
       "volume_ratio": 0.41
     },
     {
@@ -7986,33 +7973,20 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.632,
-      "volume_ratio": 0.42
+      "volume_ratio": 0.43
     },
     {
       "ticker": "CE",
       "score": 70,
       "phase": 4,
-      "current_price": 44.63,
+      "current_price": 44.53,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.525,
+      "rs_slope": -0.53,
       "volume_ratio": 0.31
-    },
-    {
-      "ticker": "CF",
-      "score": 70,
-      "phase": 4,
-      "current_price": 110.97,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward_ratio": null,
-      "entry_quality": null,
-      "breakout_price": null,
-      "rs_slope": -0.795,
-      "volume_ratio": 0.24
     },
     {
       "ticker": "CG",
@@ -8025,7 +7999,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.753,
-      "volume_ratio": 0.24
+      "volume_ratio": 0.25
     },
     {
       "ticker": "CGNX",
@@ -8044,27 +8018,27 @@
       "ticker": "CIEN",
       "score": 70,
       "phase": 4,
-      "current_price": 268.85,
+      "current_price": 267.35,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": 0.401,
+      "rs_slope": 0.387,
       "volume_ratio": 0.28
     },
     {
       "ticker": "CM",
       "score": 70,
       "phase": 4,
-      "current_price": 105.59,
+      "current_price": 105.66,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.529,
-      "volume_ratio": 0.23
+      "rs_slope": -0.527,
+      "volume_ratio": 0.24
     },
     {
       "ticker": "DEA",
@@ -8077,58 +8051,58 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.313,
-      "volume_ratio": 0.42
+      "volume_ratio": 0.43
     },
     {
       "ticker": "ELA",
       "score": 70,
       "phase": 4,
-      "current_price": 10.98,
+      "current_price": 10.88,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.141,
+      "rs_slope": -0.162,
       "volume_ratio": 0.54
     },
     {
       "ticker": "EQT",
       "score": 70,
       "phase": 4,
-      "current_price": 48.77,
+      "current_price": 48.75,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.719,
-      "volume_ratio": 0.25
+      "rs_slope": -0.72,
+      "volume_ratio": 0.3
     },
     {
       "ticker": "ESI",
       "score": 70,
       "phase": 4,
-      "current_price": 31.62,
+      "current_price": 31.57,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.055,
+      "rs_slope": -0.059,
       "volume_ratio": 0.2
     },
     {
       "ticker": "FAF",
       "score": 70,
       "phase": 4,
-      "current_price": 59.87,
+      "current_price": 59.95,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.42,
+      "rs_slope": -0.416,
       "volume_ratio": 0.41
     },
     {
@@ -8142,7 +8116,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.647,
-      "volume_ratio": 0.28
+      "volume_ratio": 0.32
     },
     {
       "ticker": "FRPH",
@@ -8168,7 +8142,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -2.104,
-      "volume_ratio": 0.47
+      "volume_ratio": 0.48
     },
     {
       "ticker": "GFS",
@@ -8181,7 +8155,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": 0.112,
-      "volume_ratio": 0.37
+      "volume_ratio": 0.38
     },
     {
       "ticker": "GIL",
@@ -8194,7 +8168,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.078,
-      "volume_ratio": 0.35
+      "volume_ratio": 0.38
     },
     {
       "ticker": "HAL",
@@ -8207,7 +8181,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.432,
-      "volume_ratio": 0.2
+      "volume_ratio": 0.21
     },
     {
       "ticker": "HMY",
@@ -8232,7 +8206,7 @@
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.464,
+      "rs_slope": -0.459,
       "volume_ratio": 0.32
     },
     {
@@ -8298,7 +8272,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.545,
-      "volume_ratio": 0.43
+      "volume_ratio": 0.73
     },
     {
       "ticker": "MDB",
@@ -8337,7 +8311,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.672,
-      "volume_ratio": 0.42
+      "volume_ratio": 0.43
     },
     {
       "ticker": "MLI",
@@ -8350,7 +8324,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.152,
-      "volume_ratio": 0.2
+      "volume_ratio": 0.46
     },
     {
       "ticker": "MRVL",
@@ -8363,7 +8337,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": 0.906,
-      "volume_ratio": 0.26
+      "volume_ratio": 0.28
     },
     {
       "ticker": "MTG",
@@ -8402,7 +8376,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -3.45,
-      "volume_ratio": 0.4
+      "volume_ratio": 0.46
     },
     {
       "ticker": "NPO",
@@ -8428,7 +8402,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": 0.693,
-      "volume_ratio": 0.47
+      "volume_ratio": 0.48
     },
     {
       "ticker": "OTF",
@@ -8519,7 +8493,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.376,
-      "volume_ratio": 0.36
+      "volume_ratio": 0.62
     },
     {
       "ticker": "STLD",
@@ -8532,7 +8506,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.416,
-      "volume_ratio": 0.27
+      "volume_ratio": 0.34
     },
     {
       "ticker": "STNE",
@@ -8571,7 +8545,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.409,
-      "volume_ratio": 0.3
+      "volume_ratio": 0.57
     },
     {
       "ticker": "TBBK",
@@ -8597,7 +8571,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.573,
-      "volume_ratio": 0.54
+      "volume_ratio": 0.57
     },
     {
       "ticker": "THRM",
@@ -8636,7 +8610,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": 0.104,
-      "volume_ratio": 0.28
+      "volume_ratio": 0.29
     },
     {
       "ticker": "TT",
@@ -8649,7 +8623,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.533,
-      "volume_ratio": 0.28
+      "volume_ratio": 0.29
     },
     {
       "ticker": "TTMI",
@@ -8688,7 +8662,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.503,
-      "volume_ratio": 0.26
+      "volume_ratio": 0.27
     },
     {
       "ticker": "VEL",
@@ -8779,7 +8753,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -1.083,
-      "volume_ratio": 0.36
+      "volume_ratio": 0.45
     },
     {
       "ticker": "BCAX",
@@ -8805,7 +8779,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -1.099,
-      "volume_ratio": 0.17
+      "volume_ratio": 0.18
     },
     {
       "ticker": "CTNM",
@@ -8824,26 +8798,26 @@
       "ticker": "DHI",
       "score": 67,
       "phase": 4,
-      "current_price": 131.87,
+      "current_price": 131.49,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -1.339,
+      "rs_slope": -1.346,
       "volume_ratio": 0.3
     },
     {
       "ticker": "FIG",
       "score": 67,
       "phase": 4,
-      "current_price": 14.15,
+      "current_price": 14.13,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -1.877,
+      "rs_slope": -1.879,
       "volume_ratio": 0.29
     },
     {
@@ -8857,7 +8831,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -1.136,
-      "volume_ratio": 0.71
+      "volume_ratio": 0.82
     },
     {
       "ticker": "GEF",
@@ -8870,7 +8844,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -1.089,
-      "volume_ratio": 0.3
+      "volume_ratio": 0.4
     },
     {
       "ticker": "GIII",
@@ -8882,7 +8856,7 @@
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -1.112,
+      "rs_slope": -1.111,
       "volume_ratio": 0.27
     },
     {
@@ -8961,7 +8935,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -1.728,
-      "volume_ratio": 0.23
+      "volume_ratio": 0.24
     },
     {
       "ticker": "IONS",
@@ -9026,7 +9000,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -1.079,
-      "volume_ratio": 0.28
+      "volume_ratio": 0.32
     },
     {
       "ticker": "SCHL",
@@ -9091,7 +9065,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -1.025,
-      "volume_ratio": 0.44
+      "volume_ratio": 0.45
     },
     {
       "ticker": "WSO",
@@ -9136,26 +9110,26 @@
       "ticker": "ABX",
       "score": 65,
       "phase": 4,
-      "current_price": 6.05,
+      "current_price": 6.04,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.028,
+      "rs_slope": -0.03,
       "volume_ratio": 0.56
     },
     {
       "ticker": "ADM",
       "score": 65,
       "phase": 4,
-      "current_price": 62.06,
+      "current_price": 61.89,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.619,
+      "rs_slope": -0.626,
       "volume_ratio": 0.37
     },
     {
@@ -9169,26 +9143,26 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.259,
-      "volume_ratio": 0.4
+      "volume_ratio": 0.47
     },
     {
       "ticker": "AEM",
       "score": 65,
       "phase": 4,
-      "current_price": 171.37,
+      "current_price": 171.45,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.788,
+      "rs_slope": -0.787,
       "volume_ratio": 0.21
     },
     {
       "ticker": "AIT",
       "score": 65,
       "phase": 4,
-      "current_price": 294.15,
+      "current_price": 294.11,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
@@ -9196,6 +9170,19 @@
       "breakout_price": null,
       "rs_slope": -0.262,
       "volume_ratio": 0.28
+    },
+    {
+      "ticker": "ALB",
+      "score": 65,
+      "phase": 4,
+      "current_price": 82.71,
+      "stop_loss": null,
+      "target_price": null,
+      "risk_reward_ratio": null,
+      "entry_quality": null,
+      "breakout_price": null,
+      "rs_slope": -0.065,
+      "volume_ratio": 0.36
     },
     {
       "ticker": "ALGN",
@@ -9234,6 +9221,19 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.297,
+      "volume_ratio": 0.24
+    },
+    {
+      "ticker": "ASIX",
+      "score": 65,
+      "phase": 4,
+      "current_price": 13.6,
+      "stop_loss": null,
+      "target_price": null,
+      "risk_reward_ratio": null,
+      "entry_quality": null,
+      "breakout_price": null,
+      "rs_slope": -0.128,
       "volume_ratio": 0.24
     },
     {
@@ -9292,13 +9292,13 @@
       "ticker": "BBT",
       "score": 65,
       "phase": 4,
-      "current_price": 27.34,
+      "current_price": 27.31,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.707,
+      "rs_slope": -0.71,
       "volume_ratio": 0.28
     },
     {
@@ -9312,45 +9312,45 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.111,
-      "volume_ratio": 0.41
+      "volume_ratio": 0.58
     },
     {
       "ticker": "BFAM",
       "score": 65,
       "phase": 4,
-      "current_price": 47.34,
+      "current_price": 47.36,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.386,
+      "rs_slope": -0.385,
       "volume_ratio": 0.25
     },
     {
       "ticker": "BFH",
       "score": 65,
       "phase": 4,
-      "current_price": 87.71,
+      "current_price": 87.59,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.193,
-      "volume_ratio": 0.26
+      "rs_slope": -0.197,
+      "volume_ratio": 0.27
     },
     {
       "ticker": "BFS",
       "score": 65,
       "phase": 4,
-      "current_price": 28.0,
+      "current_price": 28.01,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.025,
+      "rs_slope": -0.024,
       "volume_ratio": 0.23
     },
     {
@@ -9364,72 +9364,59 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.138,
-      "volume_ratio": 0.28
+      "volume_ratio": 0.31
     },
     {
       "ticker": "BKSY",
       "score": 65,
       "phase": 4,
-      "current_price": 17.85,
+      "current_price": 17.8,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": 1.078,
+      "rs_slope": 1.071,
       "volume_ratio": 0.44
     },
     {
       "ticker": "BROS",
       "score": 65,
       "phase": 4,
-      "current_price": 32.4,
+      "current_price": 32.54,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.974,
+      "rs_slope": -0.964,
       "volume_ratio": 0.42
     },
     {
       "ticker": "BSAC",
       "score": 65,
       "phase": 4,
-      "current_price": 31.1,
+      "current_price": 31.11,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.139,
-      "volume_ratio": 0.27
+      "rs_slope": -0.138,
+      "volume_ratio": 0.31
     },
     {
       "ticker": "BVN",
       "score": 65,
       "phase": 4,
-      "current_price": 21.03,
+      "current_price": 21.12,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.811,
-      "volume_ratio": 0.19
-    },
-    {
-      "ticker": "BWA",
-      "score": 65,
-      "phase": 4,
-      "current_price": 50.18,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward_ratio": null,
-      "entry_quality": null,
-      "breakout_price": null,
-      "rs_slope": -0.249,
-      "volume_ratio": 0.22
+      "rs_slope": -0.801,
+      "volume_ratio": 0.2
     },
     {
       "ticker": "CCB",
@@ -9461,27 +9448,27 @@
       "ticker": "CIM",
       "score": 65,
       "phase": 4,
-      "current_price": 6.78,
+      "current_price": 6.76,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.157,
-      "volume_ratio": 0.34
+      "rs_slope": -0.166,
+      "volume_ratio": 0.35
     },
     {
       "ticker": "CLB",
       "score": 65,
       "phase": 4,
-      "current_price": 8.25,
+      "current_price": 8.2,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.423,
-      "volume_ratio": 0.53
+      "rs_slope": -0.438,
+      "volume_ratio": 0.54
     },
     {
       "ticker": "CLDX",
@@ -9500,14 +9487,14 @@
       "ticker": "CLH",
       "score": 65,
       "phase": 4,
-      "current_price": 290.55,
+      "current_price": 290.76,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.226,
-      "volume_ratio": 0.24
+      "rs_slope": -0.224,
+      "volume_ratio": 0.25
     },
     {
       "ticker": "CLMT",
@@ -9533,32 +9520,32 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.546,
-      "volume_ratio": 0.78
+      "volume_ratio": 0.79
     },
     {
       "ticker": "CLS",
       "score": 65,
       "phase": 4,
-      "current_price": 230.39,
+      "current_price": 228.99,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": 1.44,
+      "rs_slope": 1.425,
       "volume_ratio": 0.3
     },
     {
       "ticker": "CMC",
       "score": 65,
       "phase": 4,
-      "current_price": 59.88,
+      "current_price": 59.9,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.328,
+      "rs_slope": -0.327,
       "volume_ratio": 0.28
     },
     {
@@ -9578,13 +9565,13 @@
       "ticker": "COF",
       "score": 65,
       "phase": 4,
-      "current_price": 171.71,
+      "current_price": 171.88,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.443,
+      "rs_slope": -0.44,
       "volume_ratio": 0.24
     },
     {
@@ -9598,45 +9585,45 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.253,
-      "volume_ratio": 0.55
+      "volume_ratio": 0.56
     },
     {
       "ticker": "CRC",
       "score": 65,
       "phase": 4,
-      "current_price": 42.16,
+      "current_price": 42.02,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.886,
+      "rs_slope": -0.895,
       "volume_ratio": 0.38
     },
     {
       "ticker": "CRCL",
       "score": 65,
       "phase": 4,
-      "current_price": 47.85,
+      "current_price": 47.91,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.046,
-      "volume_ratio": 0.57
+      "rs_slope": -0.043,
+      "volume_ratio": 0.6
     },
     {
       "ticker": "CRGY",
       "score": 65,
       "phase": 4,
-      "current_price": 10.17,
+      "current_price": 10.13,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.692,
+      "rs_slope": -0.702,
       "volume_ratio": 0.26
     },
     {
@@ -9650,45 +9637,45 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": 0.08,
-      "volume_ratio": 0.2
+      "volume_ratio": 0.21
     },
     {
       "ticker": "CTGO",
       "score": 65,
       "phase": 4,
-      "current_price": 10.17,
+      "current_price": 10.19,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.919,
+      "rs_slope": -0.914,
       "volume_ratio": 0.55
     },
     {
       "ticker": "CTO",
       "score": 65,
       "phase": 4,
-      "current_price": 19.12,
+      "current_price": 19.1,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.35,
+      "rs_slope": -0.354,
       "volume_ratio": 0.26
     },
     {
       "ticker": "CTVA",
       "score": 65,
       "phase": 4,
-      "current_price": 7.76,
+      "current_price": 7.73,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.505,
+      "rs_slope": -0.513,
       "volume_ratio": 0.29
     },
     {
@@ -9708,26 +9695,26 @@
       "ticker": "DB",
       "score": 65,
       "phase": 4,
-      "current_price": 32.87,
+      "current_price": 32.9,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.354,
-      "volume_ratio": 0.37
+      "rs_slope": -0.351,
+      "volume_ratio": 0.38
     },
     {
       "ticker": "DBD",
       "score": 65,
       "phase": 4,
-      "current_price": 51.59,
+      "current_price": 51.55,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.447,
+      "rs_slope": -0.449,
       "volume_ratio": 0.24
     },
     {
@@ -9741,7 +9728,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": 0.721,
-      "volume_ratio": 0.14
+      "volume_ratio": 0.16
     },
     {
       "ticker": "DIOD",
@@ -9760,65 +9747,78 @@
       "ticker": "DKS",
       "score": 65,
       "phase": 4,
-      "current_price": 126.84,
+      "current_price": 127.23,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.869,
+      "rs_slope": -0.862,
       "volume_ratio": 0.39
+    },
+    {
+      "ticker": "DOCN",
+      "score": 65,
+      "phase": 4,
+      "current_price": 82.82,
+      "stop_loss": null,
+      "target_price": null,
+      "risk_reward_ratio": null,
+      "entry_quality": null,
+      "breakout_price": null,
+      "rs_slope": 0.401,
+      "volume_ratio": 0.21
     },
     {
       "ticker": "DTK",
       "score": 65,
       "phase": 4,
-      "current_price": 20.65,
+      "current_price": 20.75,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.123,
+      "rs_slope": -0.111,
       "volume_ratio": 1.0
     },
     {
       "ticker": "DY",
       "score": 65,
       "phase": 4,
-      "current_price": 181.06,
+      "current_price": 179.63,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.071,
+      "rs_slope": -0.09,
       "volume_ratio": 0.28
     },
     {
       "ticker": "EBF",
       "score": 65,
       "phase": 4,
-      "current_price": 18.52,
+      "current_price": 18.48,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.397,
-      "volume_ratio": 0.34
+      "rs_slope": -0.402,
+      "volume_ratio": 0.37
     },
     {
       "ticker": "ECVT",
       "score": 65,
       "phase": 4,
-      "current_price": 9.83,
+      "current_price": 9.8,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.161,
+      "rs_slope": -0.168,
       "volume_ratio": 0.29
     },
     {
@@ -9838,26 +9838,26 @@
       "ticker": "ENS",
       "score": 65,
       "phase": 4,
-      "current_price": 133.41,
+      "current_price": 132.96,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.195,
+      "rs_slope": -0.203,
       "volume_ratio": 0.3
     },
     {
       "ticker": "ETD",
       "score": 65,
       "phase": 4,
-      "current_price": 13.64,
+      "current_price": 13.6,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.709,
+      "rs_slope": -0.716,
       "volume_ratio": 0.24
     },
     {
@@ -9884,7 +9884,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.135,
-      "volume_ratio": 0.22
+      "volume_ratio": 0.26
     },
     {
       "ticker": "EXPE",
@@ -9903,40 +9903,40 @@
       "ticker": "FBP",
       "score": 65,
       "phase": 4,
-      "current_price": 21.53,
+      "current_price": 21.52,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.848,
+      "rs_slope": -0.85,
       "volume_ratio": 0.24
     },
     {
       "ticker": "FC",
       "score": 65,
       "phase": 4,
-      "current_price": 11.66,
+      "current_price": 11.79,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.617,
+      "rs_slope": -0.59,
       "volume_ratio": 0.52
     },
     {
       "ticker": "FCX",
       "score": 65,
       "phase": 4,
-      "current_price": 51.26,
+      "current_price": 51.18,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.516,
-      "volume_ratio": 0.23
+      "rs_slope": -0.52,
+      "volume_ratio": 0.26
     },
     {
       "ticker": "FHB",
@@ -9955,13 +9955,13 @@
       "ticker": "FIS",
       "score": 65,
       "phase": 4,
-      "current_price": 25.07,
+      "current_price": 25.01,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.216,
+      "rs_slope": -0.222,
       "volume_ratio": 0.25
     },
     {
@@ -9975,7 +9975,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": 1.139,
-      "volume_ratio": 0.19
+      "volume_ratio": 0.36
     },
     {
       "ticker": "GBFH",
@@ -10066,7 +10066,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.033,
-      "volume_ratio": 0.62
+      "volume_ratio": 0.63
     },
     {
       "ticker": "GNL",
@@ -10080,19 +10080,6 @@
       "breakout_price": null,
       "rs_slope": -0.24,
       "volume_ratio": 0.42
-    },
-    {
-      "ticker": "GTY",
-      "score": 65,
-      "phase": 4,
-      "current_price": 28.16,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward_ratio": null,
-      "entry_quality": null,
-      "breakout_price": null,
-      "rs_slope": -0.111,
-      "volume_ratio": 0.22
     },
     {
       "ticker": "GWRS",
@@ -10131,7 +10118,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.864,
-      "volume_ratio": 0.49
+      "volume_ratio": 0.5
     },
     {
       "ticker": "HLI",
@@ -10261,7 +10248,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.573,
-      "volume_ratio": 0.27
+      "volume_ratio": 0.4
     },
     {
       "ticker": "JBSS",
@@ -10300,7 +10287,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.054,
-      "volume_ratio": 0.28
+      "volume_ratio": 0.92
     },
     {
       "ticker": "KEX",
@@ -10326,7 +10313,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.821,
-      "volume_ratio": 0.35
+      "volume_ratio": 0.37
     },
     {
       "ticker": "KLIC",
@@ -10371,7 +10358,7 @@
       "ticker": "KTOS",
       "score": 65,
       "phase": 4,
-      "current_price": 33.6,
+      "current_price": 33.61,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
@@ -10417,7 +10404,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.459,
-      "volume_ratio": 0.41
+      "volume_ratio": 0.42
     },
     {
       "ticker": "LINE",
@@ -10443,7 +10430,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": 1.24,
-      "volume_ratio": 0.4
+      "volume_ratio": 0.43
     },
     {
       "ticker": "LMAT",
@@ -10482,7 +10469,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.404,
-      "volume_ratio": 0.25
+      "volume_ratio": 0.29
     },
     {
       "ticker": "LWAY",
@@ -10521,7 +10508,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.688,
-      "volume_ratio": 0.21
+      "volume_ratio": 0.42
     },
     {
       "ticker": "MLYS",
@@ -10599,7 +10586,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.506,
-      "volume_ratio": 0.36
+      "volume_ratio": 0.37
     },
     {
       "ticker": "NMFC",
@@ -10611,7 +10598,7 @@
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.113,
+      "rs_slope": -0.111,
       "volume_ratio": 0.5
     },
     {
@@ -10729,7 +10716,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.93,
-      "volume_ratio": 0.36
+      "volume_ratio": 0.37
     },
     {
       "ticker": "OMF",
@@ -10742,7 +10729,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.321,
-      "volume_ratio": 0.25
+      "volume_ratio": 0.26
     },
     {
       "ticker": "OPFI",
@@ -10755,7 +10742,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.53,
-      "volume_ratio": 0.27
+      "volume_ratio": 0.28
     },
     {
       "ticker": "OSIS",
@@ -10781,7 +10768,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.579,
-      "volume_ratio": 0.26
+      "volume_ratio": 0.32
     },
     {
       "ticker": "PAAS",
@@ -10794,7 +10781,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.732,
-      "volume_ratio": 0.25
+      "volume_ratio": 0.3
     },
     {
       "ticker": "PEGA",
@@ -10807,7 +10794,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.593,
-      "volume_ratio": 0.31
+      "volume_ratio": 0.81
     },
     {
       "ticker": "POST",
@@ -10832,7 +10819,7 @@
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.063,
+      "rs_slope": -0.062,
       "volume_ratio": 0.2
     },
     {
@@ -10911,7 +10898,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.26,
-      "volume_ratio": 0.17
+      "volume_ratio": 0.18
     },
     {
       "ticker": "ROAD",
@@ -11001,7 +10988,7 @@
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": 0.682,
+      "rs_slope": 0.684,
       "volume_ratio": 0.49
     },
     {
@@ -11015,7 +11002,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.636,
-      "volume_ratio": 0.18
+      "volume_ratio": 0.38
     },
     {
       "ticker": "SFM",
@@ -11041,7 +11028,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.427,
-      "volume_ratio": 0.3
+      "volume_ratio": 0.36
     },
     {
       "ticker": "SMTC",
@@ -11054,7 +11041,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": 1.179,
-      "volume_ratio": 0.46
+      "volume_ratio": 0.48
     },
     {
       "ticker": "SNA",
@@ -11080,7 +11067,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.567,
-      "volume_ratio": 0.45
+      "volume_ratio": 0.46
     },
     {
       "ticker": "SNEX",
@@ -11106,7 +11093,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.026,
-      "volume_ratio": 0.43
+      "volume_ratio": 0.44
     },
     {
       "ticker": "STRA",
@@ -11197,7 +11184,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.597,
-      "volume_ratio": 0.3
+      "volume_ratio": 0.31
     },
     {
       "ticker": "UEC",
@@ -11210,7 +11197,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.373,
-      "volume_ratio": 0.53
+      "volume_ratio": 0.55
     },
     {
       "ticker": "UMAC",
@@ -11223,7 +11210,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": 0.538,
-      "volume_ratio": 0.58
+      "volume_ratio": 0.59
     },
     {
       "ticker": "UMC",
@@ -11262,7 +11249,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.529,
-      "volume_ratio": 0.16
+      "volume_ratio": 0.19
     },
     {
       "ticker": "VMET",
@@ -11287,8 +11274,8 @@
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.381,
-      "volume_ratio": 0.57
+      "rs_slope": -0.376,
+      "volume_ratio": 0.66
     },
     {
       "ticker": "VRT",
@@ -11301,7 +11288,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": 0.204,
-      "volume_ratio": 0.24
+      "volume_ratio": 0.25
     },
     {
       "ticker": "VTS",
@@ -11411,26 +11398,26 @@
       "ticker": "CAVA",
       "score": 62,
       "phase": 4,
-      "current_price": 54.76,
+      "current_price": 54.37,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -1.146,
+      "rs_slope": -1.162,
       "volume_ratio": 0.48
     },
     {
       "ticker": "EXP",
       "score": 62,
       "phase": 4,
-      "current_price": 171.41,
+      "current_price": 170.99,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -1.009,
+      "rs_slope": -1.015,
       "volume_ratio": 0.6
     },
     {
@@ -11470,20 +11457,20 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -1.257,
-      "volume_ratio": 0.38
+      "volume_ratio": 0.39
     },
     {
       "ticker": "AA",
       "score": 60,
       "phase": 4,
-      "current_price": 35.85,
+      "current_price": 35.89,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.237,
-      "volume_ratio": 0.38
+      "rs_slope": -0.234,
+      "volume_ratio": 0.47
     },
     {
       "ticker": "ACAD",
@@ -11515,13 +11502,13 @@
       "ticker": "AESI",
       "score": 60,
       "phase": 4,
-      "current_price": 6.14,
+      "current_price": 6.08,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": 0.086,
+      "rs_slope": 0.059,
       "volume_ratio": 0.4
     },
     {
@@ -11536,19 +11523,6 @@
       "breakout_price": null,
       "rs_slope": 0.752,
       "volume_ratio": 0.24
-    },
-    {
-      "ticker": "ALB",
-      "score": 60,
-      "phase": 4,
-      "current_price": 83.27,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward_ratio": null,
-      "entry_quality": null,
-      "breakout_price": null,
-      "rs_slope": -0.048,
-      "volume_ratio": 0.36
     },
     {
       "ticker": "ALNT",
@@ -11590,19 +11564,6 @@
       "volume_ratio": 0.19
     },
     {
-      "ticker": "ASIX",
-      "score": 60,
-      "phase": 4,
-      "current_price": 13.63,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward_ratio": null,
-      "entry_quality": null,
-      "breakout_price": null,
-      "rs_slope": -0.123,
-      "volume_ratio": 0.24
-    },
-    {
       "ticker": "AURA",
       "score": 60,
       "phase": 4,
@@ -11619,14 +11580,14 @@
       "ticker": "AVA",
       "score": 60,
       "phase": 4,
-      "current_price": 36.68,
+      "current_price": 36.66,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.904,
-      "volume_ratio": 0.22
+      "rs_slope": -0.905,
+      "volume_ratio": 0.23
     },
     {
       "ticker": "AXTI",
@@ -11639,46 +11600,46 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": 0.578,
-      "volume_ratio": 0.49
+      "volume_ratio": 0.51
     },
     {
       "ticker": "BHE",
       "score": 60,
       "phase": 4,
-      "current_price": 59.78,
+      "current_price": 59.83,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": 0.198,
-      "volume_ratio": 0.26
+      "rs_slope": 0.201,
+      "volume_ratio": 0.37
     },
     {
       "ticker": "BOOT",
       "score": 60,
       "phase": 4,
-      "current_price": 126.2,
+      "current_price": 126.67,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.221,
+      "rs_slope": -0.213,
       "volume_ratio": 0.86
     },
     {
       "ticker": "BSM",
       "score": 60,
       "phase": 4,
-      "current_price": 13.39,
+      "current_price": 13.25,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.414,
-      "volume_ratio": 0.77
+      "rs_slope": -0.44,
+      "volume_ratio": 0.93
     },
     {
       "ticker": "CASK",
@@ -11730,7 +11691,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": 0.203,
-      "volume_ratio": 0.52
+      "volume_ratio": 0.53
     },
     {
       "ticker": "COO",
@@ -11749,40 +11710,27 @@
       "ticker": "CPS",
       "score": 60,
       "phase": 4,
-      "current_price": 18.75,
+      "current_price": 18.8,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": 0.462,
+      "rs_slope": 0.47,
       "volume_ratio": 0.24
     },
     {
       "ticker": "DEC",
       "score": 60,
       "phase": 4,
-      "current_price": 12.76,
+      "current_price": 12.77,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.202,
+      "rs_slope": -0.2,
       "volume_ratio": 0.42
-    },
-    {
-      "ticker": "DELL",
-      "score": 60,
-      "phase": 4,
-      "current_price": 368.95,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward_ratio": null,
-      "entry_quality": null,
-      "breakout_price": null,
-      "rs_slope": 0.33,
-      "volume_ratio": 0.33
     },
     {
       "ticker": "DGII",
@@ -11808,26 +11756,13 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.269,
-      "volume_ratio": 0.5
-    },
-    {
-      "ticker": "DOCN",
-      "score": 60,
-      "phase": 4,
-      "current_price": 83.28,
-      "stop_loss": null,
-      "target_price": null,
-      "risk_reward_ratio": null,
-      "entry_quality": null,
-      "breakout_price": null,
-      "rs_slope": 0.415,
-      "volume_ratio": 0.2
+      "volume_ratio": 0.51
     },
     {
       "ticker": "DOV",
       "score": 60,
       "phase": 4,
-      "current_price": 196.24,
+      "current_price": 196.19,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
@@ -11840,26 +11775,39 @@
       "ticker": "DVA",
       "score": 60,
       "phase": 4,
-      "current_price": 165.7,
+      "current_price": 165.17,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": -0.108,
+      "rs_slope": -0.116,
       "volume_ratio": 0.28
+    },
+    {
+      "ticker": "DVN",
+      "score": 60,
+      "phase": 4,
+      "current_price": 43.59,
+      "stop_loss": null,
+      "target_price": null,
+      "risk_reward_ratio": null,
+      "entry_quality": null,
+      "breakout_price": null,
+      "rs_slope": -0.282,
+      "volume_ratio": 0.46
     },
     {
       "ticker": "ESE",
       "score": 60,
       "phase": 4,
-      "current_price": 227.39,
+      "current_price": 226.31,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": 0.035,
+      "rs_slope": 0.023,
       "volume_ratio": 0.16
     },
     {
@@ -11925,7 +11873,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.633,
-      "volume_ratio": 0.22
+      "volume_ratio": 0.28
     },
     {
       "ticker": "HNRG",
@@ -11990,7 +11938,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": 0.1,
-      "volume_ratio": 0.38
+      "volume_ratio": 0.41
     },
     {
       "ticker": "INVA",
@@ -12003,7 +11951,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.486,
-      "volume_ratio": 0.22
+      "volume_ratio": 0.32
     },
     {
       "ticker": "KE",
@@ -12016,7 +11964,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": 0.157,
-      "volume_ratio": 0.37
+      "volume_ratio": 0.38
     },
     {
       "ticker": "L",
@@ -12100,13 +12048,13 @@
       "ticker": "MNRO",
       "score": 60,
       "phase": 4,
-      "current_price": 7.45,
+      "current_price": 7.46,
       "stop_loss": null,
       "target_price": null,
       "risk_reward_ratio": null,
       "entry_quality": null,
       "breakout_price": null,
-      "rs_slope": 0.737,
+      "rs_slope": 0.738,
       "volume_ratio": 0.27
     },
     {
@@ -12133,7 +12081,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": 0.774,
-      "volume_ratio": 0.4
+      "volume_ratio": 0.41
     },
     {
       "ticker": "MS",
@@ -12159,7 +12107,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": 0.147,
-      "volume_ratio": 0.21
+      "volume_ratio": 0.22
     },
     {
       "ticker": "MTRX",
@@ -12263,7 +12211,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.199,
-      "volume_ratio": 0.17
+      "volume_ratio": 0.18
     },
     {
       "ticker": "NVDA",
@@ -12367,7 +12315,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.665,
-      "volume_ratio": 0.36
+      "volume_ratio": 0.42
     },
     {
       "ticker": "PRDO",
@@ -12471,7 +12419,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.899,
-      "volume_ratio": 0.44
+      "volume_ratio": 0.45
     },
     {
       "ticker": "SQM",
@@ -12484,7 +12432,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": 0.019,
-      "volume_ratio": 0.19
+      "volume_ratio": 0.2
     },
     {
       "ticker": "SSYS",
@@ -12614,7 +12562,7 @@
       "entry_quality": null,
       "breakout_price": null,
       "rs_slope": -0.779,
-      "volume_ratio": 0.2
+      "volume_ratio": 0.26
     }
   ]
 }
